@@ -1,0 +1,532 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- SEO Meta Tags -->
+    <meta name="description" content="أعمالنا المنجزة - مشاريع نفخر بإنجازها في مختلف القطاعات الاستثمارية">
+    <meta name="keywords" content="مشاريع منجزة, أعمال مكتملة, إنجازات, مشاريع استثمارية, portfolio">
+    <meta name="author" content="International Agency for Economic Development and Investment LLC">
+    <meta name="robots" content="index, follow">
+
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://dev-invest.com/completed-projects.html">
+    <meta property="og:title" content="أعمالنا المنجزة | Completed Projects - الوكالة الدولية">
+    <meta property="og:description" content="مشاريع نفخر بإنجازها في مختلف القطاعات">
+    <meta property="og:image" content="https://dev-invest.com/assets/og-projects.jpg">
+
+    <!-- Twitter -->
+    <meta property="twitter:card" content="summary_large_image">
+    <meta property="twitter:url" content="https://dev-invest.com/completed-projects.html">
+    <meta property="twitter:title" content="أعمالنا المنجزة | Completed Projects - الوكالة الدولية">
+    <meta property="twitter:description" content="مشاريع نفخر بإنجازها في مختلف القطاعات">
+    <meta property="twitter:image" content="https://dev-invest.com/assets/og-projects.jpg">
+
+    <!-- Canonical URL -->
+    <link rel="canonical" href="https://dev-invest.com/completed-projects.html">
+
+    <title class="translatable" data-ar="أعمالنا المنجزة | الوكالة الدولية" data-en="Completed Projects | International Agency">أعمالنا المنجزة | الوكالة الدولية</title>
+
+    <!-- Bootstrap CSS (RTL/LTR will be dynamically loaded) -->
+    <link id="bootstrap-css" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.rtl.min.css" rel="stylesheet">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;600;700;900&family=Roboto:wght@300;400;500;700;900&display=swap" rel="stylesheet">
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar navbar-expand-lg navbar-dark fixed-top" id="mainNav">
+        <div class="container">
+            <a class="navbar-brand" href="index.html">
+                <i class="fas fa-gem me-2"></i>
+                <span class="translatable" data-ar="الوكالة الدولية" data-en="International Agency">الوكالة الدولية</span>
+            </a>
+
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link translatable" data-ar="الرئيسية" data-en="Home" href="index.html">الرئيسية</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link translatable" data-ar="من نحن" data-en="About Us" href="about.html">من نحن</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link translatable" data-ar="قطاعاتنا" data-en="Our Sectors" href="sectors.html">قطاعاتنا</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link translatable" data-ar="خدماتنا" data-en="Our Services" href="services.html">خدماتنا</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link translatable" data-ar="انتشارنا العالمي" data-en="Global Presence" href="global-presence.html">انتشارنا العالمي</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link active translatable" data-ar="أعمالنا المنجزة" data-en="Completed Projects" href="completed-projects.html">أعمالنا المنجزة</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link translatable" data-ar="بوابة المعرفة" data-en="Knowledge Portal" href="knowledge-portal.html">بوابة المعرفة</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link translatable" data-ar="تواصل معنا" data-en="Contact Us" href="contact.html">تواصل معنا</a>
+                    </li>
+                </ul>
+
+                <!-- Language Switcher -->
+                <button class="btn btn-outline-gold ms-3" id="languageToggle" onclick="toggleLanguage()">
+                    <i class="fas fa-globe me-1"></i>
+                    <span id="langText">English</span>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <section class="page-header">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-lg-8 mx-auto text-center">
+                    <h1 class="hero-title mb-4 translatable" data-ar="أعمالنا المنجزة" data-en="Our Completed Projects">أعمالنا المنجزة</h1>
+                    <p class="hero-subtitle mb-4 translatable"
+                       data-ar="إنجازات نفخر بها عبر مختلف القطاعات الاستثمارية"
+                       data-en="Achievements we are proud of across various investment sectors">
+                        إنجازات نفخر بها عبر مختلف القطاعات الاستثمارية
+                    </p>
+                    <div class="breadcrumb-custom">
+                        <a href="index.html" class="translatable" data-ar="الرئيسية" data-en="Home">الرئيسية</a>
+                        <i class="fas fa-chevron-left mx-2"></i>
+                        <span class="translatable" data-ar="أعمالنا المنجزة" data-en="Completed Projects">أعمالنا المنجزة</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Statistics Section -->
+    <section class="py-5 bg-light">
+        <div class="container">
+            <div class="row g-4">
+                <div class="col-lg-3 col-md-6">
+                    <div class="stat-card-projects text-center">
+                        <div class="stat-icon-projects">
+                            <i class="fas fa-check-circle"></i>
+                        </div>
+                        <h3 class="stat-number-projects">50+</h3>
+                        <p class="stat-label-projects translatable" data-ar="مشروع مُنجز" data-en="Completed Projects">مشروع مُنجز</p>
+                    </div>
+                </div>
+                <div class="col-lg-3 col-md-6">
+                    <div class="stat-card-projects text-center">
+                        <div class="stat-icon-projects">
+                            <i class="fas fa-globe-americas"></i>
+                        </div>
+                        <h3 class="stat-number-projects">15+</h3>
+                        <p class="stat-label-projects translatable" data-ar="دولة" data-en="Countries">دولة</p>
+                    </div>
+                </div>
+                <div class="col-lg-3 col-md-6">
+                    <div class="stat-card-projects text-center">
+                        <div class="stat-icon-projects">
+                            <i class="fas fa-users"></i>
+                        </div>
+                        <h3 class="stat-number-projects">200+</h3>
+                        <p class="stat-label-projects translatable" data-ar="شريك وعميل" data-en="Partners & Clients">شريك وعميل</p>
+                    </div>
+                </div>
+                <div class="col-lg-3 col-md-6">
+                    <div class="stat-card-projects text-center">
+                        <div class="stat-icon-projects">
+                            <i class="fas fa-award"></i>
+                        </div>
+                        <h3 class="stat-number-projects">100%</h3>
+                        <p class="stat-label-projects translatable" data-ar="نسبة الإنجاز" data-en="Success Rate">نسبة الإنجاز</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Filter Buttons -->
+    <section class="py-5">
+        <div class="container">
+            <div class="text-center mb-5">
+                <h2 class="section-title translatable" data-ar="تصفح مشاريعنا حسب القطاع" data-en="Browse Our Projects by Sector">تصفح مشاريعنا حسب القطاع</h2>
+            </div>
+            <div class="project-filters text-center mb-5">
+                <button class="filter-btn active" data-filter="all">
+                    <span class="translatable" data-ar="الكل" data-en="All">الكل</span>
+                </button>
+                <button class="filter-btn" data-filter="mining">
+                    <span class="translatable" data-ar="التعدين" data-en="Mining">التعدين</span>
+                </button>
+                <button class="filter-btn" data-filter="tourism">
+                    <span class="translatable" data-ar="السياحة" data-en="Tourism">السياحة</span>
+                </button>
+                <button class="filter-btn" data-filter="realestate">
+                    <span class="translatable" data-ar="العقارات" data-en="Real Estate">العقارات</span>
+                </button>
+                <button class="filter-btn" data-filter="construction">
+                    <span class="translatable" data-ar="البناء" data-en="Construction">البناء</span>
+                </button>
+                <button class="filter-btn" data-filter="admin">
+                    <span class="translatable" data-ar="الخدمات الإدارية" data-en="Admin Services">الخدمات الإدارية</span>
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Grid -->
+    <section class="pb-5">
+        <div class="container">
+            <div class="row g-4" id="projectsGrid">
+                <!-- Project 1: Mining -->
+                <div class="col-lg-4 col-md-6 project-item" data-category="mining">
+                    <div class="project-card">
+                        <div class="project-image">
+                            <img src="https://images.unsplash.com/photo-1589939705384-5185137a7f0f?w=600&h=400&fit=crop" alt="Mining Project">
+                            <div class="project-overlay">
+                                <div class="project-category">
+                                    <span class="translatable" data-ar="التعدين" data-en="Mining">التعدين</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="project-content">
+                            <h3 class="project-title translatable"
+                                data-ar="مشروع استخراج المعادن - الصومال"
+                                data-en="Minerals Extraction Project - Somalia">
+                                مشروع استخراج المعادن - الصومال
+                            </h3>
+                            <p class="project-description translatable"
+                               data-ar="مشروع تعديني متكامل لاستخراج ومعالجة المعادن الثمينة بطاقة إنتاجية تصل إلى 50,000 طن سنوياً"
+                               data-en="Integrated mining project for extracting and processing precious metals with production capacity of 50,000 tons annually">
+                                مشروع تعديني متكامل لاستخراج ومعالجة المعادن الثمينة بطاقة إنتاجية تصل إلى 50,000 طن سنوياً
+                            </p>
+                            <div class="project-meta">
+                                <span><i class="fas fa-map-marker-alt"></i> <span class="translatable" data-ar="مقديشو، الصومال" data-en="Mogadishu, Somalia">مقديشو، الصومال</span></span>
+                                <span><i class="fas fa-calendar"></i> 2024</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 2: Tourism -->
+                <div class="col-lg-4 col-md-6 project-item" data-category="tourism">
+                    <div class="project-card">
+                        <div class="project-image">
+                            <img src="https://images.unsplash.com/photo-1566073771259-6a8506099945?w=600&h=400&fit=crop" alt="Tourism Project">
+                            <div class="project-overlay">
+                                <div class="project-category">
+                                    <span class="translatable" data-ar="السياحة" data-en="Tourism">السياحة</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="project-content">
+                            <h3 class="project-title translatable"
+                                data-ar="منتجع الساحل الذهبي - عُمان"
+                                data-en="Golden Coast Resort - Oman">
+                                منتجع الساحل الذهبي - عُمان
+                            </h3>
+                            <p class="project-description translatable"
+                               data-ar="منتجع سياحي فاخر يضم 150 غرفة وجناحاً مع مرافق ترفيهية عالمية المستوى على شاطئ بحر العرب"
+                               data-en="Luxury tourist resort with 150 rooms and suites with world-class recreational facilities on Arabian Sea coast">
+                                منتجع سياحي فاخر يضم 150 غرفة وجناحاً مع مرافق ترفيهية عالمية المستوى على شاطئ بحر العرب
+                            </p>
+                            <div class="project-meta">
+                                <span><i class="fas fa-map-marker-alt"></i> <span class="translatable" data-ar="صلالة، عُمان" data-en="Salalah, Oman">صلالة، عُمان</span></span>
+                                <span><i class="fas fa-calendar"></i> 2024</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 3: Real Estate -->
+                <div class="col-lg-4 col-md-6 project-item" data-category="realestate">
+                    <div class="project-card">
+                        <div class="project-image">
+                            <img src="https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?w=600&h=400&fit=crop" alt="Real Estate Project">
+                            <div class="project-overlay">
+                                <div class="project-category">
+                                    <span class="translatable" data-ar="العقارات" data-en="Real Estate">العقارات</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="project-content">
+                            <h3 class="project-title translatable"
+                                data-ar="مجمع الأعمال الدولي - دبي"
+                                data-en="International Business Complex - Dubai">
+                                مجمع الأعمال الدولي - دبي
+                            </h3>
+                            <p class="project-description translatable"
+                               data-ar="مجمع تجاري وإداري متكامل بمساحة 50,000 متر مربع يضم مكاتب فاخرة ومحلات تجارية"
+                               data-en="Integrated commercial and administrative complex with 50,000 sqm including luxury offices and shops">
+                                مجمع تجاري وإداري متكامل بمساحة 50,000 متر مربع يضم مكاتب فاخرة ومحلات تجارية
+                            </p>
+                            <div class="project-meta">
+                                <span><i class="fas fa-map-marker-alt"></i> <span class="translatable" data-ar="دبي، الإمارات" data-en="Dubai, UAE">دبي، الإمارات</span></span>
+                                <span><i class="fas fa-calendar"></i> 2023</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 4: Construction -->
+                <div class="col-lg-4 col-md-6 project-item" data-category="construction">
+                    <div class="project-card">
+                        <div class="project-image">
+                            <img src="https://images.unsplash.com/photo-1541888946425-d81bb19240f5?w=600&h=400&fit=crop" alt="Construction Project">
+                            <div class="project-overlay">
+                                <div class="project-category">
+                                    <span class="translatable" data-ar="البناء" data-en="Construction">البناء</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="project-content">
+                            <h3 class="project-title translatable"
+                                data-ar="مشروع البنية التحتية - كينيا"
+                                data-en="Infrastructure Project - Kenya">
+                                مشروع البنية التحتية - كينيا
+                            </h3>
+                            <p class="project-description translatable"
+                               data-ar="مشروع بنية تحتية شامل يتضمن إنشاء طرق وجسور بطول 50 كم مع محطات خدمات متكاملة"
+                               data-en="Comprehensive infrastructure project including construction of 50km roads and bridges with integrated service stations">
+                                مشروع بنية تحتية شامل يتضمن إنشاء طرق وجسور بطول 50 كم مع محطات خدمات متكاملة
+                            </p>
+                            <div class="project-meta">
+                                <span><i class="fas fa-map-marker-alt"></i> <span class="translatable" data-ar="نيروبي، كينيا" data-en="Nairobi, Kenya">نيروبي، كينيا</span></span>
+                                <span><i class="fas fa-calendar"></i> 2024</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 5: Admin Services -->
+                <div class="col-lg-4 col-md-6 project-item" data-category="admin">
+                    <div class="project-card">
+                        <div class="project-image">
+                            <img src="https://images.unsplash.com/photo-1552664730-d307ca884978?w=600&h=400&fit=crop" alt="Admin Services Project">
+                            <div class="project-overlay">
+                                <div class="project-category">
+                                    <span class="translatable" data-ar="خدمات إدارية" data-en="Admin Services">خدمات إدارية</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="project-content">
+                            <h3 class="project-title translatable"
+                                data-ar="إعادة هيكلة شركة وطنية - عُمان"
+                                data-en="National Company Restructuring - Oman">
+                                إعادة هيكلة شركة وطنية - عُمان
+                            </h3>
+                            <p class="project-description translatable"
+                               data-ar="مشروع استشاري متكامل لإعادة هيكلة وتطوير العمليات الإدارية لشركة وطنية كبرى بنسبة تحسين 45%"
+                               data-en="Integrated consulting project for restructuring and developing administrative operations with 45% improvement rate">
+                                مشروع استشاري متكامل لإعادة هيكلة وتطوير العمليات الإدارية لشركة وطنية كبرى بنسبة تحسين 45%
+                            </p>
+                            <div class="project-meta">
+                                <span><i class="fas fa-map-marker-alt"></i> <span class="translatable" data-ar="مسقط، عُمان" data-en="Muscat, Oman">مسقط، عُمان</span></span>
+                                <span><i class="fas fa-calendar"></i> 2023</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 6: Real Estate -->
+                <div class="col-lg-4 col-md-6 project-item" data-category="realestate">
+                    <div class="project-card">
+                        <div class="project-image">
+                            <img src="https://images.unsplash.com/photo-1560448204-e02f11c3d0e2?w=600&h=400&fit=crop" alt="Residential Complex">
+                            <div class="project-overlay">
+                                <div class="project-category">
+                                    <span class="translatable" data-ar="العقارات" data-en="Real Estate">العقارات</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="project-content">
+                            <h3 class="project-title translatable"
+                                data-ar="المجمع السكني الفاخر - الرياض"
+                                data-en="Luxury Residential Complex - Riyadh">
+                                المجمع السكني الفاخر - الرياض
+                            </h3>
+                            <p class="project-description translatable"
+                               data-ar="مجمع سكني راقي يضم 200 وحدة سكنية مع مرافق ترفيهية وخدمية متكاملة على مساحة 100,000 متر مربع"
+                               data-en="High-end residential complex with 200 housing units and integrated recreational facilities on 100,000 sqm">
+                                مجمع سكني راقي يضم 200 وحدة سكنية مع مرافق ترفيهية وخدمية متكاملة على مساحة 100,000 متر مربع
+                            </p>
+                            <div class="project-meta">
+                                <span><i class="fas fa-map-marker-alt"></i> <span class="translatable" data-ar="الرياض، السعودية" data-en="Riyadh, Saudi Arabia">الرياض، السعودية</span></span>
+                                <span><i class="fas fa-calendar"></i> 2023</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Call to Action -->
+    <section class="cta-section py-5">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-8 mx-auto text-center">
+                    <h2 class="display-5 mb-4 translatable"
+                        data-ar="هل لديك مشروع جديد؟"
+                        data-en="Do You Have a New Project?">
+                        هل لديك مشروع جديد؟
+                    </h2>
+                    <p class="lead mb-4 translatable"
+                       data-ar="دعنا نساعدك في تحويل رؤيتك إلى واقع ملموس"
+                       data-en="Let us help you turn your vision into reality">
+                        دعنا نساعدك في تحويل رؤيتك إلى واقع ملموس
+                    </p>
+                    <div class="d-flex gap-3 justify-content-center flex-wrap">
+                        <a href="contact.html" class="btn btn-gold btn-lg translatable" data-ar="تواصل معنا" data-en="Contact Us">تواصل معنا</a>
+                        <a href="services.html" class="btn btn-outline-light btn-lg translatable" data-ar="خدماتنا" data-en="Our Services">خدماتنا</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer py-5">
+        <div class="container">
+            <div class="row g-4">
+                <!-- Company Info -->
+                <div class="col-lg-4">
+                    <h4 class="mb-4 translatable" data-ar="الوكالة الدولية" data-en="International Agency">الوكالة الدولية</h4>
+                    <p class="translatable"
+                       data-ar="شركة رائدة في مجال التنمية الاقتصادية والاستثمار وإدارة المشاريع متعددة القطاعات"
+                       data-en="A leading company in economic development, investment, and multi-sector project management">
+                        شركة رائدة في مجال التنمية الاقتصادية والاستثمار وإدارة المشاريع متعددة القطاعات
+                    </p>
+                    <div class="social-links mt-4">
+                        <a href="#" class="me-3"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" class="me-3"><i class="fab fa-twitter"></i></a>
+                        <a href="#" class="me-3"><i class="fab fa-linkedin-in"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                    </div>
+                </div>
+
+                <!-- Quick Links -->
+                <div class="col-lg-2 col-md-6">
+                    <h5 class="mb-4 translatable" data-ar="روابط سريعة" data-en="Quick Links">روابط سريعة</h5>
+                    <ul class="list-unstyled footer-links">
+                        <li><a href="index.html" class="translatable" data-ar="الرئيسية" data-en="Home">الرئيسية</a></li>
+                        <li><a href="about.html" class="translatable" data-ar="من نحن" data-en="About Us">من نحن</a></li>
+                        <li><a href="sectors.html" class="translatable" data-ar="قطاعاتنا" data-en="Our Sectors">قطاعاتنا</a></li>
+                        <li><a href="services.html" class="translatable" data-ar="خدماتنا" data-en="Services">خدماتنا</a></li>
+                    </ul>
+                </div>
+
+                <!-- More Links -->
+                <div class="col-lg-3 col-md-6">
+                    <h5 class="mb-4 translatable" data-ar="المزيد" data-en="More">المزيد</h5>
+                    <ul class="list-unstyled footer-links">
+                        <li><a href="global-presence.html" class="translatable" data-ar="انتشارنا العالمي" data-en="Global Presence">انتشارنا العالمي</a></li>
+                        <li><a href="completed-projects.html" class="translatable" data-ar="أعمالنا المنجزة" data-en="Completed Projects">أعمالنا المنجزة</a></li>
+                        <li><a href="knowledge-portal.html" class="translatable" data-ar="بوابة المعرفة" data-en="Knowledge Portal">بوابة المعرفة</a></li>
+                        <li><a href="contact.html" class="translatable" data-ar="تواصل معنا" data-en="Contact">تواصل معنا</a></li>
+                    </ul>
+                </div>
+
+                <!-- Contact Info -->
+                <div class="col-lg-3 col-md-6">
+                    <h5 class="mb-4 translatable" data-ar="معلومات التواصل" data-en="Contact Info">معلومات التواصل</h5>
+                    <ul class="list-unstyled footer-contact">
+                        <li>
+                            <i class="fas fa-map-marker-alt me-2"></i>
+                            <span class="translatable" data-ar="المعبيلة الجنوبية – السيب – مسقط" data-en="South Al Maabilah - Seeb - Muscat">المعبيلة الجنوبية – السيب – مسقط</span>
+                        </li>
+                        <li>
+                            <i class="fas fa-envelope me-2"></i>
+                            <a href="mailto:info@iedi.com">info@iedi.com</a>
+                        </li>
+                        <li>
+                            <i class="fas fa-phone me-2"></i>
+                            <span>+968 XXXX XXXX</span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+
+            <hr class="my-4">
+
+            <div class="row">
+                <div class="col-md-6 text-center text-md-start">
+                    <p class="mb-0">
+                        <span class="translatable" data-ar="© 2025 الوكالة الدولية. جميع الحقوق محفوظة" data-en="© 2025 International Agency. All rights reserved">© 2025 الوكالة الدولية. جميع الحقوق محفوظة</span>
+                    </p>
+                </div>
+                <div class="col-md-6 text-center text-md-end">
+                    <p class="mb-0">
+                        <span class="translatable" data-ar="رقم السجل التجاري:" data-en="CR No:">رقم السجل التجاري:</span> 1625895
+                    </p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+
+    <!-- Language System -->
+    <script src="language.js"></script>
+
+    <!-- Custom Scripts -->
+    <script src="script.js"></script>
+
+    <!-- Project Filter Script -->
+    <script>
+        document.addEventListener('DOMContentLoaded', function() {
+            const filterButtons = document.querySelectorAll('.filter-btn');
+            const projectItems = document.querySelectorAll('.project-item');
+
+            filterButtons.forEach(button => {
+                button.addEventListener('click', function() {
+                    // Remove active class from all buttons
+                    filterButtons.forEach(btn => btn.classList.remove('active'));
+                    // Add active class to clicked button
+                    this.classList.add('active');
+
+                    const filterValue = this.getAttribute('data-filter');
+
+                    projectItems.forEach(item => {
+                        if (filterValue === 'all') {
+                            item.style.display = 'block';
+                            setTimeout(() => {
+                                item.style.opacity = '1';
+                                item.style.transform = 'scale(1)';
+                            }, 10);
+                        } else {
+                            if (item.getAttribute('data-category') === filterValue) {
+                                item.style.display = 'block';
+                                setTimeout(() => {
+                                    item.style.opacity = '1';
+                                    item.style.transform = 'scale(1)';
+                                }, 10);
+                            } else {
+                                item.style.opacity = '0';
+                                item.style.transform = 'scale(0.8)';
+                                setTimeout(() => {
+                                    item.style.display = 'none';
+                                }, 300);
+                            }
+                        }
+                    });
+                });
+            });
+        });
+    </script>
+</body>
+</html>

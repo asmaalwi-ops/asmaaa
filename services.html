@@ -1,0 +1,441 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- SEO Meta Tags -->
+    <meta name="description" content="خدمات متكاملة من الوكالة الدولية: الخدمات الإدارية، الاستشارية، الوساطة المالية، المقاولات والتطوير، وتأمين الشركات">
+    <meta name="keywords" content="خدمات إدارية, استشارات استثمارية, وساطة مالية, مقاولات, تأمين شركات, إدارة مشاريع">
+    <meta name="author" content="International Agency for Economic Development and Investment LLC">
+    <meta name="robots" content="index, follow">
+
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://dev-invest.com/services.html">
+    <meta property="og:title" content="خدماتنا | Our Services - الوكالة الدولية">
+    <meta property="og:description" content="منظومة متكاملة من الخدمات الإدارية والاستشارية والتنفيذية">
+    <meta property="og:image" content="https://dev-invest.com/assets/og-services.jpg">
+
+    <!-- Twitter -->
+    <meta property="twitter:card" content="summary_large_image">
+    <meta property="twitter:url" content="https://dev-invest.com/services.html">
+    <meta property="twitter:title" content="خدماتنا | Our Services - الوكالة الدولية">
+    <meta property="twitter:description" content="منظومة متكاملة من الخدمات">
+    <meta property="twitter:image" content="https://dev-invest.com/assets/og-services.jpg">
+
+    <!-- Canonical URL -->
+    <link rel="canonical" href="https://dev-invest.com/services.html">
+
+    <title class="translatable" data-ar="خدماتنا | الوكالة الدولية للتنمية والاستثمار" data-en="Our Services | International Agency">خدماتنا | الوكالة الدولية للتنمية والاستثمار</title>
+
+    <!-- Bootstrap CSS (RTL/LTR will be dynamically loaded) -->
+    <link id="bootstrap-css" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.rtl.min.css" rel="stylesheet">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;600;700;900&family=Roboto:wght@300;400;500;700;900&display=swap" rel="stylesheet">
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar navbar-expand-lg navbar-dark fixed-top" id="mainNav">
+        <div class="container">
+            <a class="navbar-brand" href="index.html">
+                <i class="fas fa-gem me-2"></i>
+                <span class="translatable" data-ar="الوكالة الدولية" data-en="International Agency">الوكالة الدولية</span>
+            </a>
+
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link translatable" data-ar="الرئيسية" data-en="Home" href="index.html">الرئيسية</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link translatable" data-ar="من نحن" data-en="About Us" href="about.html">من نحن</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link translatable" data-ar="قطاعاتنا" data-en="Our Sectors" href="sectors.html">قطاعاتنا</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link active translatable" data-ar="خدماتنا" data-en="Our Services" href="services.html">خدماتنا</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link translatable" data-ar="انتشارنا العالمي" data-en="Global Presence" href="global-presence.html">انتشارنا العالمي</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link translatable" data-ar="أعمالنا المنجزة" data-en="Completed Projects" href="completed-projects.html">أعمالنا المنجزة</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link translatable" data-ar="بوابة المعرفة" data-en="Knowledge Portal" href="knowledge-portal.html">بوابة المعرفة</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link translatable" data-ar="تواصل معنا" data-en="Contact Us" href="contact.html">تواصل معنا</a>
+                    </li>
+                </ul>
+
+                <!-- Language Switcher -->
+                <button class="btn btn-outline-gold ms-3" id="languageToggle" onclick="toggleLanguage()">
+                    <i class="fas fa-globe me-1"></i>
+                    <span id="langText">English</span>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <section class="page-header">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-lg-10 mx-auto text-center">
+                    <h1 class="hero-title mb-4 translatable" data-ar="خدماتنا المتكاملة" data-en="Our Comprehensive Services">خدماتنا المتكاملة</h1>
+                    <p class="hero-subtitle mb-4 translatable"
+                       data-ar="منظومة متكاملة من الخدمات الإدارية والاستشارية والتنفيذية لتحويل الأفكار إلى إنجازات ملموسة"
+                       data-en="A comprehensive system of administrative, consulting, and executive services to transform ideas into tangible achievements">
+                        منظومة متكاملة من الخدمات الإدارية والاستشارية والتنفيذية لتحويل الأفكار إلى إنجازات ملموسة
+                    </p>
+                    <div class="breadcrumb-custom">
+                        <a href="index.html" class="translatable" data-ar="الرئيسية" data-en="Home">الرئيسية</a>
+                        <i class="fas fa-chevron-left mx-2"></i>
+                        <span class="translatable" data-ar="خدماتنا" data-en="Our Services">خدماتنا</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Introduction Section -->
+    <section class="py-5">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-10 mx-auto">
+                    <div class="intro-box p-5 bg-light rounded shadow-sm">
+                        <p class="lead text-center mb-4 translatable"
+                           data-ar="في شركة الوكالة الدولية للتنمية الاقتصادية والاستثمار، لا نكتفي بخلق الفرص الاستثمارية… بل نُقدّم منظومة متكاملة من الخدمات الإدارية والاستشارية والتنفيذية التي تُمكّن شركاءنا من تحويل الأفكار إلى إنجازات ملموسة ومشروعات ذات قيمة اقتصادية وتنموية عالية."
+                           data-en="At the International Agency for Economic Development and Investment, we don't just create investment opportunities... we provide a comprehensive system of administrative, consulting, and executive services that enable our partners to transform ideas into tangible achievements and projects of high economic and developmental value.">
+                            في شركة الوكالة الدولية للتنمية الاقتصادية والاستثمار، لا نكتفي بخلق الفرص الاستثمارية… بل نُقدّم منظومة متكاملة من الخدمات الإدارية والاستشارية والتنفيذية التي تُمكّن شركاءنا من تحويل الأفكار إلى إنجازات ملموسة ومشروعات ذات قيمة اقتصادية وتنموية عالية.
+                        </p>
+                        <p class="text-center translatable"
+                           data-ar="نُدرك أن بيئة الأعمال العالمية تتغير بوتيرة متسارعة، لذلك صُمّمت خدماتنا لتكون مرنة، قابلة للتخصيص، ومتوافقة مع احتياجات كل شريك، سواء كان مستثمرًا فرديًا، مؤسسة مالية، شركة تطوير، أو جهة حكومية."
+                           data-en="We understand that the global business environment is changing at an accelerating pace, so our services are designed to be flexible, customizable, and compatible with the needs of each partner, whether an individual investor, financial institution, development company, or government entity.">
+                            نُدرك أن بيئة الأعمال العالمية تتغير بوتيرة متسارعة، لذلك صُمّمت خدماتنا لتكون مرنة، قابلة للتخصيص، ومتوافقة مع احتياجات كل شريك، سواء كان مستثمرًا فرديًا، مؤسسة مالية، شركة تطوير، أو جهة حكومية.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Service 1: Administrative Solutions -->
+    <section class="service-detail py-5 bg-light">
+        <div class="container">
+            <div class="row align-items-center mb-5">
+                <div class="col-lg-6 mb-4 mb-lg-0">
+                    <div class="service-image-wrapper">
+                        <img src="https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?w=800&h=600&fit=crop"
+                             alt="Administrative Solutions" class="img-fluid rounded shadow-lg">
+                    </div>
+                </div>
+                <div class="col-lg-6">
+                    <div class="service-badge">
+                        <i class="fas fa-tasks"></i>
+                    </div>
+                    <h2 class="service-title translatable"
+                        data-ar="📌 أولاً: الخدمات الإدارية"
+                        data-en="📌 First: Administrative Solutions">
+                        📌 أولاً: الخدمات الإدارية
+                    </h2>
+                    <h4 class="text-muted mb-3 translatable" data-ar="الحلول الإدارية" data-en="Administrative Solutions">الحلول الإدارية</h4>
+
+                    <div class="service-offerings mt-4">
+                        <ul class="offerings-list">
+                            <li class="translatable" data-ar="تطوير الهياكل الإدارية للشركات والمشروعات" data-en="Developing administrative structures for companies and projects">تطوير الهياكل الإدارية للشركات والمشروعات</li>
+                            <li class="translatable" data-ar="إعداد اللوائح الداخلية وسياسات الحوكمة" data-en="Preparing internal regulations and governance policies">إعداد اللوائح الداخلية وسياسات الحوكمة</li>
+                            <li class="translatable" data-ar="تصميم أنظمة متابعة الأداء وضمان الجودة التشغيلية" data-en="Designing performance monitoring systems and operational quality assurance">تصميم أنظمة متابعة الأداء وضمان الجودة التشغيلية</li>
+                            <li class="translatable" data-ar="إدارة وتشغيل المشاريع بالنيابة عن العملاء" data-en="Managing and operating projects on behalf of clients (Outsourcing & Project Management)">إدارة وتشغيل المشاريع بالنيابة عن العملاء</li>
+                            <li class="translatable" data-ar="دعم الامتثال القانوني والتنظيمي وفق الأنظمة المحلية والدولية" data-en="Supporting legal and regulatory compliance according to local and international regulations">دعم الامتثال القانوني والتنظيمي وفق الأنظمة المحلية والدولية</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Service 2: Investment & Strategic Advisory -->
+    <section class="service-detail py-5">
+        <div class="container">
+            <div class="row align-items-center mb-5">
+                <div class="col-lg-6 order-lg-2 mb-4 mb-lg-0">
+                    <div class="service-image-wrapper">
+                        <img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=800&h=600&fit=crop"
+                             alt="Investment Advisory" class="img-fluid rounded shadow-lg">
+                    </div>
+                </div>
+                <div class="col-lg-6 order-lg-1">
+                    <div class="service-badge">
+                        <i class="fas fa-chart-line"></i>
+                    </div>
+                    <h2 class="service-title translatable"
+                        data-ar="📊 ثانيًا: الخدمات الاستشارية"
+                        data-en="📊 Second: Investment & Strategic Advisory">
+                        📊 ثانيًا: الخدمات الاستشارية
+                    </h2>
+                    <h4 class="text-muted mb-3 translatable" data-ar="الاستشارات الاستثمارية والاستراتيجية" data-en="Investment & Strategic Advisory">الاستشارات الاستثمارية والاستراتيجية</h4>
+
+                    <div class="service-offerings mt-4">
+                        <ul class="offerings-list">
+                            <li class="translatable" data-ar="تقديم دراسات جدوى اقتصادية وفنية عالية الدقة" data-en="Providing high-precision economic and technical feasibility studies">تقديم دراسات جدوى اقتصادية وفنية عالية الدقة</li>
+                            <li class="translatable" data-ar="إعداد استراتيجيات دخول الأسواق المحلية والدولية" data-en="Preparing market entry strategies for local and international markets">إعداد استراتيجيات دخول الأسواق المحلية والدولية</li>
+                            <li class="translatable" data-ar="تقديم استشارات مالية واستثمارية مبنية على تحليل المخاطر والفرص" data-en="Providing financial and investment consulting based on risk and opportunity analysis">تقديم استشارات مالية واستثمارية مبنية على تحليل المخاطر والفرص</li>
+                            <li class="translatable" data-ar="تصميم خطط النمو والتوسع للمشروعات القائمة والجديدة" data-en="Designing growth and expansion plans for existing and new projects">تصميم خطط النمو والتوسع للمشروعات القائمة والجديدة</li>
+                            <li class="translatable" data-ar="تمكين الشركاء من اتخاذ قرارات مستنيرة عبر تحليل البيانات والاتجاهات الاقتصادية" data-en="Enabling partners to make informed decisions through data and economic trends analysis">تمكين الشركاء من اتخاذ قرارات مستنيرة عبر تحليل البيانات والاتجاهات الاقتصادية</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Service 3: Financial & Brokerage Services -->
+    <section class="service-detail py-5 bg-light">
+        <div class="container">
+            <div class="row align-items-center mb-5">
+                <div class="col-lg-6 mb-4 mb-lg-0">
+                    <div class="service-image-wrapper">
+                        <img src="https://images.unsplash.com/photo-1559526324-4b87b5e36e44?w=800&h=600&fit=crop"
+                             alt="Financial Services" class="img-fluid rounded shadow-lg">
+                    </div>
+                </div>
+                <div class="col-lg-6">
+                    <div class="service-badge">
+                        <i class="fas fa-handshake"></i>
+                    </div>
+                    <h2 class="service-title translatable"
+                        data-ar="🧭 ثالثًا: خدمات الوساطة والربط المالي"
+                        data-en="🧭 Third: Financial & Brokerage Services">
+                        🧭 ثالثًا: خدمات الوساطة والربط المالي
+                    </h2>
+                    <h4 class="text-muted mb-3 translatable" data-ar="الخدمات المالية والوساطة" data-en="Financial & Brokerage Services">الخدمات المالية والوساطة</h4>
+
+                    <div class="service-offerings mt-4">
+                        <ul class="offerings-list">
+                            <li class="translatable" data-ar="ربط المستثمرين بالمشروعات ذات العائد التنموي" data-en="Connecting investors with projects of developmental returns">ربط المستثمرين بالمشروعات ذات العائد التنموي</li>
+                            <li class="translatable" data-ar="تسهيل الشراكات بين القطاعين العام والخاص (PPP)" data-en="Facilitating public-private partnerships (PPP)">تسهيل الشراكات بين القطاعين العام والخاص (PPP)</li>
+                            <li class="translatable" data-ar="التفاوض وإدارة الاتفاقيات الاستثمارية والتمويلية" data-en="Negotiating and managing investment and financing agreements">التفاوض وإدارة الاتفاقيات الاستثمارية والتمويلية</li>
+                            <li class="translatable" data-ar="تيسير عمليات الاستحواذ والاندماج للشركات (M&A)" data-en="Facilitating company mergers and acquisitions (M&A)">تيسير عمليات الاستحواذ والاندماج للشركات (M&A)</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Service 4: Development & Construction Support -->
+    <section class="service-detail py-5">
+        <div class="container">
+            <div class="row align-items-center mb-5">
+                <div class="col-lg-6 order-lg-2 mb-4 mb-lg-0">
+                    <div class="service-image-wrapper">
+                        <img src="https://images.unsplash.com/photo-1541888946425-d81bb19240f5?w=800&h=600&fit=crop"
+                             alt="Construction" class="img-fluid rounded shadow-lg">
+                    </div>
+                </div>
+                <div class="col-lg-6 order-lg-1">
+                    <div class="service-badge">
+                        <i class="fas fa-hard-hat"></i>
+                    </div>
+                    <h2 class="service-title translatable"
+                        data-ar="🏗️ رابعًا: خدمات المقاولات والتطوير"
+                        data-en="🏗️ Fourth: Development & Construction Support">
+                        🏗️ رابعًا: خدمات المقاولات والتطوير
+                    </h2>
+                    <h4 class="text-muted mb-3 translatable" data-ar="دعم التطوير والإنشاءات" data-en="Development & Construction Support">دعم التطوير والإنشاءات</h4>
+
+                    <div class="service-offerings mt-4">
+                        <ul class="offerings-list">
+                            <li class="translatable" data-ar="إدارة عمليات التصميم والإنشاء لمختلف المشاريع الاستثمارية" data-en="Managing design and construction processes for various investment projects">إدارة عمليات التصميم والإنشاء لمختلف المشاريع الاستثمارية</li>
+                            <li class="translatable" data-ar="تقديم خدمات فنية وهندسية من خلال شبكة شركاء موثوقة" data-en="Providing technical and engineering services through a reliable partner network">تقديم خدمات فنية وهندسية من خلال شبكة شركاء موثوقة</li>
+                            <li class="translatable" data-ar="ضمان تطبيق معايير الجودة والاستدامة في مراحل التنفيذ" data-en="Ensuring quality and sustainability standards in execution phases">ضمان تطبيق معايير الجودة والاستدامة في مراحل التنفيذ</li>
+                            <li class="translatable" data-ar="تقديم حلول ذكية للبنية التحتية والمرافق الحيوية" data-en="Providing smart solutions for infrastructure and vital facilities">تقديم حلول ذكية للبنية التحتية والمرافق الحيوية</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Service 5: Company Security Solutions -->
+    <section class="service-detail py-5 bg-light">
+        <div class="container">
+            <div class="row align-items-center mb-5">
+                <div class="col-lg-6 mb-4 mb-lg-0">
+                    <div class="service-image-wrapper">
+                        <img src="https://images.unsplash.com/photo-1563013544-824ae1b704d3?w=800&h=600&fit=crop"
+                             alt="Security Solutions" class="img-fluid rounded shadow-lg">
+                    </div>
+                </div>
+                <div class="col-lg-6">
+                    <div class="service-badge">
+                        <i class="fas fa-shield-alt"></i>
+                    </div>
+                    <h2 class="service-title translatable"
+                        data-ar="🛡️ خامسًا: خدمات تأمين الشركات"
+                        data-en="🛡️ Fifth: Company Security Solutions">
+                        🛡️ خامسًا: خدمات تأمين الشركات
+                    </h2>
+                    <h4 class="text-muted mb-3 translatable" data-ar="حلول أمن الشركات" data-en="Company Security Solutions">حلول أمن الشركات</h4>
+
+                    <div class="service-offerings mt-4">
+                        <ul class="offerings-list">
+                            <li class="translatable" data-ar="تأمين المشاريع الاستثمارية ضد المخاطر التشغيلية والمالية" data-en="Securing investment projects against operational and financial risks">تأمين المشاريع الاستثمارية ضد المخاطر التشغيلية والمالية</li>
+                            <li class="translatable" data-ar="توفير حلول أمنية وإجرائية متكاملة لحماية الأصول" data-en="Providing comprehensive security and procedural solutions to protect assets">توفير حلول أمنية وإجرائية متكاملة لحماية الأصول</li>
+                            <li class="translatable" data-ar="تقديم استشارات في إدارة المخاطر ووضع خطط استجابة للطوارئ" data-en="Providing risk management consulting and emergency response planning">تقديم استشارات في إدارة المخاطر ووضع خطط استجابة للطوارئ</li>
+                            <li class="translatable" data-ar="تعزيز استمرارية الأعمال وضمان سلامة البيئة الاستثمارية" data-en="Enhancing business continuity and ensuring investment environment safety">تعزيز استمرارية الأعمال وضمان سلامة البيئة الاستثمارية</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Closing Statement -->
+    <section class="py-5">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-10 mx-auto">
+                    <div class="closing-box p-5 text-center" style="background: var(--navy-gradient); color: #fff; border-radius: 15px;">
+                        <h3 class="mb-4 translatable" data-ar="رؤيتنا للقيمة المضافة" data-en="Our Vision of Added Value">رؤيتنا للقيمة المضافة</h3>
+                        <p class="lead translatable"
+                           data-ar="نؤمن أن القيمة الحقيقية لأي مشروع لا تتحقق فقط بالتمويل، بل بالتخطيط الدقيق والتنفيذ الذكي والإدارة المحترفة. ومن هنا، نُقدّم خدماتنا كحزمة حلول متكاملة تدعم شركاءنا في كل مرحلة من مراحل رحلة الاستثمار."
+                           data-en="We believe that the true value of any project is not achieved only through financing, but through precise planning, smart execution, and professional management. From here, we offer our services as an integrated package of solutions that support our partners at every stage of the investment journey.">
+                            نؤمن أن القيمة الحقيقية لأي مشروع لا تتحقق فقط بالتمويل، بل بالتخطيط الدقيق والتنفيذ الذكي والإدارة المحترفة. ومن هنا، نُقدّم خدماتنا كحزمة حلول متكاملة تدعم شركاءنا في كل مرحلة من مراحل رحلة الاستثمار.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Call to Action -->
+    <section class="cta-section py-5">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-8 mx-auto text-center">
+                    <h2 class="display-5 mb-4 translatable"
+                        data-ar="هل أنتم مستعدون لتحويل رؤيتكم إلى واقع؟"
+                        data-en="Are You Ready to Turn Your Vision into Reality?">
+                        هل أنتم مستعدون لتحويل رؤيتكم إلى واقع؟
+                    </h2>
+                    <p class="lead mb-4 translatable"
+                       data-ar="تواصلوا معنا اليوم واكتشفوا كيف يمكن لخدماتنا المتكاملة أن تُحدث فرقًا حقيقيًا في مشروعكم"
+                       data-en="Contact us today and discover how our integrated services can make a real difference in your project">
+                        تواصلوا معنا اليوم واكتشفوا كيف يمكن لخدماتنا المتكاملة أن تُحدث فرقًا حقيقيًا في مشروعكم
+                    </p>
+                    <div class="d-flex gap-3 justify-content-center flex-wrap">
+                        <a href="contact.html" class="btn btn-gold btn-lg translatable" data-ar="تواصل معنا" data-en="Contact Us">تواصل معنا</a>
+                        <a href="sectors.html" class="btn btn-outline-light btn-lg translatable" data-ar="استكشف قطاعاتنا" data-en="Explore Our Sectors">استكشف قطاعاتنا</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer py-5">
+        <div class="container">
+            <div class="row g-4">
+                <!-- Company Info -->
+                <div class="col-lg-4">
+                    <h4 class="mb-4 translatable" data-ar="الوكالة الدولية" data-en="International Agency">الوكالة الدولية</h4>
+                    <p class="translatable"
+                       data-ar="شركة رائدة في مجال التنمية الاقتصادية والاستثمار وإدارة المشاريع متعددة القطاعات"
+                       data-en="A leading company in economic development, investment, and multi-sector project management">
+                        شركة رائدة في مجال التنمية الاقتصادية والاستثمار وإدارة المشاريع متعددة القطاعات
+                    </p>
+                    <div class="social-links mt-4">
+                        <a href="#" class="me-3"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" class="me-3"><i class="fab fa-twitter"></i></a>
+                        <a href="#" class="me-3"><i class="fab fa-linkedin-in"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                    </div>
+                </div>
+
+                <!-- Quick Links -->
+                <div class="col-lg-2 col-md-6">
+                    <h5 class="mb-4 translatable" data-ar="روابط سريعة" data-en="Quick Links">روابط سريعة</h5>
+                    <ul class="list-unstyled footer-links">
+                        <li><a href="index.html" class="translatable" data-ar="الرئيسية" data-en="Home">الرئيسية</a></li>
+                        <li><a href="about.html" class="translatable" data-ar="من نحن" data-en="About Us">من نحن</a></li>
+                        <li><a href="sectors.html" class="translatable" data-ar="قطاعاتنا" data-en="Our Sectors">قطاعاتنا</a></li>
+                        <li><a href="services.html" class="translatable" data-ar="خدماتنا" data-en="Services">خدماتنا</a></li>
+                    </ul>
+                </div>
+
+                <!-- More Links -->
+                <div class="col-lg-3 col-md-6">
+                    <h5 class="mb-4 translatable" data-ar="المزيد" data-en="More">المزيد</h5>
+                    <ul class="list-unstyled footer-links">
+                        <li><a href="global-presence.html" class="translatable" data-ar="انتشارنا العالمي" data-en="Global Presence">انتشارنا العالمي</a></li>
+                        <li><a href="completed-projects.html" class="translatable" data-ar="أعمالنا المنجزة" data-en="Completed Projects">أعمالنا المنجزة</a></li>
+                        <li><a href="knowledge-portal.html" class="translatable" data-ar="بوابة المعرفة" data-en="Knowledge Portal">بوابة المعرفة</a></li>
+                        <li><a href="contact.html" class="translatable" data-ar="تواصل معنا" data-en="Contact">تواصل معنا</a></li>
+                    </ul>
+                </div>
+
+                <!-- Contact Info -->
+                <div class="col-lg-3 col-md-6">
+                    <h5 class="mb-4 translatable" data-ar="معلومات التواصل" data-en="Contact Info">معلومات التواصل</h5>
+                    <ul class="list-unstyled footer-contact">
+                        <li>
+                            <i class="fas fa-map-marker-alt me-2"></i>
+                            <span class="translatable" data-ar="المعبيلة الجنوبية – السيب – مسقط" data-en="South Al Maabilah - Seeb - Muscat">المعبيلة الجنوبية – السيب – مسقط</span>
+                        </li>
+                        <li>
+                            <i class="fas fa-envelope me-2"></i>
+                            <a href="mailto:info@iedi.com">info@iedi.com</a>
+                        </li>
+                        <li>
+                            <i class="fas fa-phone me-2"></i>
+                            <span>+968 XXXX XXXX</span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+
+            <hr class="my-4">
+
+            <div class="row">
+                <div class="col-md-6 text-center text-md-start">
+                    <p class="mb-0">
+                        <span class="translatable" data-ar="© 2025 الوكالة الدولية. جميع الحقوق محفوظة" data-en="© 2025 International Agency. All rights reserved">© 2025 الوكالة الدولية. جميع الحقوق محفوظة</span>
+                    </p>
+                </div>
+                <div class="col-md-6 text-center text-md-end">
+                    <p class="mb-0">
+                        <span class="translatable" data-ar="رقم السجل التجاري:" data-en="CR No:">رقم السجل التجاري:</span> 1625895
+                    </p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+
+    <!-- Language System -->
+    <script src="language.js"></script>
+
+    <!-- Custom Scripts -->
+    <script src="script.js"></script>
+</body>
+</html>

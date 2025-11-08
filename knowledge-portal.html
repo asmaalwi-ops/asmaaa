@@ -1,0 +1,557 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- SEO Meta Tags -->
+    <meta name="description" content="بوابة المعرفة - مصدر موثوق لجميع المعلومات والملفات الرسمية عن الوكالة الدولية">
+    <meta name="keywords" content="بوابة المعرفة, ملفات الشركة, بروفايل الشركة, تقارير, مستندات, شراكات استراتيجية">
+    <meta name="author" content="International Agency for Economic Development and Investment LLC">
+    <meta name="robots" content="index, follow">
+
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://dev-invest.com/knowledge-portal.html">
+    <meta property="og:title" content="بوابة المعرفة | Knowledge Portal - الوكالة الدولية">
+    <meta property="og:description" content="منصة مركزية متقدمة لجميع المعلومات والملفات الرسمية">
+    <meta property="og:image" content="https://dev-invest.com/assets/og-knowledge.jpg">
+
+    <!-- Twitter -->
+    <meta property="twitter:card" content="summary_large_image">
+    <meta property="twitter:url" content="https://dev-invest.com/knowledge-portal.html">
+    <meta property="twitter:title" content="بوابة المعرفة | Knowledge Portal - الوكالة الدولية">
+    <meta property="twitter:description" content="منصة مركزية متقدمة لجميع المعلومات والملفات الرسمية">
+    <meta property="twitter:image" content="https://dev-invest.com/assets/og-knowledge.jpg">
+
+    <!-- Canonical URL -->
+    <link rel="canonical" href="https://dev-invest.com/knowledge-portal.html">
+
+    <title class="translatable" data-ar="بوابة المعرفة | الوكالة الدولية" data-en="Knowledge Portal | International Agency">بوابة المعرفة | الوكالة الدولية</title>
+
+    <!-- Bootstrap CSS (RTL/LTR will be dynamically loaded) -->
+    <link id="bootstrap-css" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.rtl.min.css" rel="stylesheet">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;600;700;900&family=Roboto:wght@300;400;500;700;900&display=swap" rel="stylesheet">
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar navbar-expand-lg navbar-dark fixed-top" id="mainNav">
+        <div class="container">
+            <a class="navbar-brand" href="index.html">
+                <i class="fas fa-gem me-2"></i>
+                <span class="translatable" data-ar="الوكالة الدولية" data-en="International Agency">الوكالة الدولية</span>
+            </a>
+
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link translatable" data-ar="الرئيسية" data-en="Home" href="index.html">الرئيسية</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link translatable" data-ar="من نحن" data-en="About Us" href="about.html">من نحن</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link translatable" data-ar="قطاعاتنا" data-en="Our Sectors" href="sectors.html">قطاعاتنا</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link translatable" data-ar="خدماتنا" data-en="Our Services" href="services.html">خدماتنا</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link translatable" data-ar="انتشارنا العالمي" data-en="Global Presence" href="global-presence.html">انتشارنا العالمي</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link translatable" data-ar="أعمالنا المنجزة" data-en="Completed Projects" href="completed-projects.html">أعمالنا المنجزة</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link active translatable" data-ar="بوابة المعرفة" data-en="Knowledge Portal" href="knowledge-portal.html">بوابة المعرفة</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link translatable" data-ar="تواصل معنا" data-en="Contact Us" href="contact.html">تواصل معنا</a>
+                    </li>
+                </ul>
+
+                <!-- Language Switcher -->
+                <button class="btn btn-outline-gold ms-3" id="languageToggle" onclick="toggleLanguage()">
+                    <i class="fas fa-globe me-1"></i>
+                    <span id="langText">English</span>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <section class="page-header">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-lg-8 mx-auto text-center">
+                    <h1 class="hero-title mb-4 translatable" data-ar="بوابة المعرفة" data-en="Knowledge Portal">بوابة المعرفة</h1>
+                    <p class="hero-subtitle mb-4 translatable"
+                       data-ar="كل ما تحتاج معرفته عن شركتنا، متاح في مكان واحد… بسهولة واحترافية"
+                       data-en="Everything you need to know about our company, available in one place… easily and professionally">
+                        كل ما تحتاج معرفته عن شركتنا، متاح في مكان واحد… بسهولة واحترافية
+                    </p>
+                    <div class="breadcrumb-custom">
+                        <a href="index.html" class="translatable" data-ar="الرئيسية" data-en="Home">الرئيسية</a>
+                        <i class="fas fa-chevron-left mx-2"></i>
+                        <span class="translatable" data-ar="بوابة المعرفة" data-en="Knowledge Portal">بوابة المعرفة</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Introduction -->
+    <section class="py-5 bg-light">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-10 mx-auto">
+                    <div class="knowledge-intro-box p-5 bg-white rounded shadow-sm">
+                        <div class="text-center mb-4">
+                            <i class="fas fa-book-open fa-4x mb-3" style="color: var(--secondary-color);"></i>
+                        </div>
+                        <p class="lead translatable"
+                           data-ar="تمثل بوابة المعرفة منصة مركزية متقدمة تتيح للمستثمرين، الشركاء، والعملاء الاطلاع على جميع الملفات والمعلومات الرسمية الخاصة بشركة الوكالة الدولية للتنمية الاقتصادية والاستثمار ش.م.م."
+                           data-en="The Knowledge Portal represents an advanced central platform that allows investors, partners, and clients to access all official files and information about the International Agency for Economic Development and Investment LLC.">
+                            تمثل بوابة المعرفة منصة مركزية متقدمة تتيح للمستثمرين، الشركاء، والعملاء الاطلاع على جميع الملفات والمعلومات الرسمية الخاصة بشركة الوكالة الدولية للتنمية الاقتصادية والاستثمار ش.م.م.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Portal Categories -->
+    <section class="py-5">
+        <div class="container">
+            <div class="text-center mb-5">
+                <h2 class="section-title translatable" data-ar="محتويات البوابة" data-en="Portal Contents">محتويات البوابة</h2>
+                <p class="section-subtitle translatable"
+                   data-ar="معلومات شاملة ومنظمة لتلبية احتياجاتك المعرفية"
+                   data-en="Comprehensive and organized information to meet your knowledge needs">
+                    معلومات شاملة ومنظمة لتلبية احتياجاتك المعرفية
+                </p>
+            </div>
+
+            <div class="row g-4">
+                <!-- Category 1: Company Profiles -->
+                <div class="col-lg-6">
+                    <div class="knowledge-category-card h-100">
+                        <div class="category-icon">
+                            <i class="fas fa-building"></i>
+                        </div>
+                        <h3 class="category-title translatable"
+                            data-ar="بروفايلات الشركة الرسمية"
+                            data-en="Official Company Profiles">
+                            بروفايلات الشركة الرسمية
+                        </h3>
+                        <p class="category-description translatable"
+                           data-ar="تحتوي على نبذة عن الشركة، الرؤية، الرسالة، القيم، والفريق القيادي، لتعكس هويتنا المؤسسية واحترافية أعمالنا."
+                           data-en="Contains an overview of the company, vision, mission, values, and leadership team, reflecting our corporate identity and professional work.">
+                            تحتوي على نبذة عن الشركة، الرؤية، الرسالة، القيم، والفريق القيادي، لتعكس هويتنا المؤسسية واحترافية أعمالنا.
+                        </p>
+                        <div class="document-list">
+                            <div class="document-item">
+                                <i class="fas fa-file-pdf"></i>
+                                <span class="translatable" data-ar="بروفايل الشركة 2025.pdf" data-en="Company Profile 2025.pdf">بروفايل الشركة 2025.pdf</span>
+                                <a href="#" class="btn-download"><i class="fas fa-download"></i></a>
+                            </div>
+                            <div class="document-item">
+                                <i class="fas fa-file-powerpoint"></i>
+                                <span class="translatable" data-ar="عرض تقديمي - نبذة عن الشركة.pptx" data-en="Presentation - About Company.pptx">عرض تقديمي - نبذة عن الشركة.pptx</span>
+                                <a href="#" class="btn-download"><i class="fas fa-download"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Category 2: Project Reports -->
+                <div class="col-lg-6">
+                    <div class="knowledge-category-card h-100">
+                        <div class="category-icon">
+                            <i class="fas fa-chart-line"></i>
+                        </div>
+                        <h3 class="category-title translatable"
+                            data-ar="تقارير المشاريع والمبادرات"
+                            data-en="Project and Initiative Reports">
+                            تقارير المشاريع والمبادرات
+                        </h3>
+                        <p class="category-description translatable"
+                           data-ar="تسلط الضوء على الإنجازات الحالية والمستقبلية، ومؤشرات الأداء ومراحل تنفيذ المشاريع، لضمان متابعة دقيقة لأعمالنا التنموية."
+                           data-en="Highlights current and future achievements, performance indicators, and project implementation phases to ensure accurate tracking of our development work.">
+                            تسلط الضوء على الإنجازات الحالية والمستقبلية، ومؤشرات الأداء ومراحل تنفيذ المشاريع، لضمان متابعة دقيقة لأعمالنا التنموية.
+                        </p>
+                        <div class="document-list">
+                            <div class="document-item">
+                                <i class="fas fa-file-pdf"></i>
+                                <span class="translatable" data-ar="تقرير الأداء السنوي 2025.pdf" data-en="Annual Performance Report 2025.pdf">تقرير الأداء السنوي 2025.pdf</span>
+                                <a href="#" class="btn-download"><i class="fas fa-download"></i></a>
+                            </div>
+                            <div class="document-item">
+                                <i class="fas fa-file-pdf"></i>
+                                <span class="translatable" data-ar="مؤشرات الأداء الربع الأول.pdf" data-en="Q1 Performance Indicators.pdf">مؤشرات الأداء الربع الأول.pdf</span>
+                                <a href="#" class="btn-download"><i class="fas fa-download"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Category 3: Partnerships -->
+                <div class="col-lg-6">
+                    <div class="knowledge-category-card h-100">
+                        <div class="category-icon">
+                            <i class="fas fa-handshake"></i>
+                        </div>
+                        <h3 class="category-title translatable"
+                            data-ar="مستندات الشراكات والتحالفات الاستراتيجية"
+                            data-en="Partnership and Strategic Alliance Documents">
+                            مستندات الشراكات والتحالفات الاستراتيجية
+                        </h3>
+                        <p class="category-description translatable"
+                           data-ar="معلومات تفصيلية عن شركاء النجاح والمستثمرين الرئيسيين الذين يساهمون في تعزيز ريادة الشركة في مختلف القطاعات."
+                           data-en="Detailed information about success partners and key investors contributing to enhancing the company's leadership across various sectors.">
+                            معلومات تفصيلية عن شركاء النجاح والمستثمرين الرئيسيين الذين يساهمون في تعزيز ريادة الشركة في مختلف القطاعات.
+                        </p>
+                        <div class="document-list">
+                            <div class="document-item">
+                                <i class="fas fa-file-pdf"></i>
+                                <span class="translatable" data-ar="دليل الشراكات الاستراتيجية.pdf" data-en="Strategic Partnerships Guide.pdf">دليل الشراكات الاستراتيجية.pdf</span>
+                                <a href="#" class="btn-download"><i class="fas fa-download"></i></a>
+                            </div>
+                            <div class="document-item">
+                                <i class="fas fa-file-powerpoint"></i>
+                                <span class="translatable" data-ar="فرص الاستثمار والشراكة.pptx" data-en="Investment and Partnership Opportunities.pptx">فرص الاستثمار والشراكة.pptx</span>
+                                <a href="#" class="btn-download"><i class="fas fa-download"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Category 4: Clients & Partners -->
+                <div class="col-lg-6">
+                    <div class="knowledge-category-card h-100">
+                        <div class="category-icon">
+                            <i class="fas fa-users"></i>
+                        </div>
+                        <h3 class="category-title translatable"
+                            data-ar="عملائنا وشركائنا الاستراتيجيين في النجاح"
+                            data-en="Our Clients and Strategic Success Partners">
+                            عملائنا وشركائنا الاستراتيجيين في النجاح
+                        </h3>
+                        <p class="category-description translatable"
+                           data-ar="عرض تفصيلي لأبرز شركائنا وعملائنا الموثوقين، وكيفية تحقيق القيمة المشتركة من خلال التعاون المستدام والشراكات طويلة الأمد."
+                           data-en="Detailed presentation of our prominent partners and trusted clients, and how to achieve shared value through sustainable cooperation and long-term partnerships.">
+                            عرض تفصيلي لأبرز شركائنا وعملائنا الموثوقين، وكيفية تحقيق القيمة المشتركة من خلال التعاون المستدام والشراكات طويلة الأمد.
+                        </p>
+                        <div class="document-list">
+                            <div class="document-item">
+                                <i class="fas fa-file-pdf"></i>
+                                <span class="translatable" data-ar="شركاؤنا في النجاح.pdf" data-en="Our Success Partners.pdf">شركاؤنا في النجاح.pdf</span>
+                                <a href="#" class="btn-download"><i class="fas fa-download"></i></a>
+                            </div>
+                            <div class="document-item">
+                                <i class="fas fa-file-pdf"></i>
+                                <span class="translatable" data-ar="قصص نجاح العملاء.pdf" data-en="Client Success Stories.pdf">قصص نجاح العملاء.pdf</span>
+                                <a href="#" class="btn-download"><i class="fas fa-download"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Category 5: Sectors & Services -->
+                <div class="col-lg-6">
+                    <div class="knowledge-category-card h-100">
+                        <div class="category-icon">
+                            <i class="fas fa-briefcase"></i>
+                        </div>
+                        <h3 class="category-title translatable"
+                            data-ar="القطاعات والخدمات"
+                            data-en="Sectors and Services">
+                            القطاعات والخدمات
+                        </h3>
+                        <p class="category-description translatable"
+                           data-ar="ملفات متخصصة تغطي كل قطاع استثماري وخدمة تقدمها الشركة، لتوفير رؤية شاملة عن أعمالنا المتنوعة."
+                           data-en="Specialized files covering each investment sector and service provided by the company, providing a comprehensive view of our diverse work.">
+                            ملفات متخصصة تغطي كل قطاع استثماري وخدمة تقدمها الشركة، لتوفير رؤية شاملة عن أعمالنا المتنوعة.
+                        </p>
+                        <div class="document-list">
+                            <div class="document-item">
+                                <i class="fas fa-file-pdf"></i>
+                                <span class="translatable" data-ar="دليل القطاعات الاستثمارية.pdf" data-en="Investment Sectors Guide.pdf">دليل القطاعات الاستثمارية.pdf</span>
+                                <a href="#" class="btn-download"><i class="fas fa-download"></i></a>
+                            </div>
+                            <div class="document-item">
+                                <i class="fas fa-file-powerpoint"></i>
+                                <span class="translatable" data-ar="نظرة عامة على الخدمات.pptx" data-en="Services Overview.pptx">نظرة عامة على الخدمات.pptx</span>
+                                <a href="#" class="btn-download"><i class="fas fa-download"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Category 6: Media & Press -->
+                <div class="col-lg-6">
+                    <div class="knowledge-category-card h-100">
+                        <div class="category-icon">
+                            <i class="fas fa-newspaper"></i>
+                        </div>
+                        <h3 class="category-title translatable"
+                            data-ar="المواد الإعلامية والبيانات الصحفية"
+                            data-en="Media Materials and Press Releases">
+                            المواد الإعلامية والبيانات الصحفية
+                        </h3>
+                        <p class="category-description translatable"
+                           data-ar="أداة مرجعية للصحافة والمستثمرين لمتابعة أخبار الشركة والاطلاع على أحدث المستجدات والتحديثات الرسمية."
+                           data-en="A reference tool for press and investors to follow company news and stay updated with the latest official developments and updates.">
+                            أداة مرجعية للصحافة والمستثمرين لمتابعة أخبار الشركة والاطلاع على أحدث المستجدات والتحديثات الرسمية.
+                        </p>
+                        <div class="document-list">
+                            <div class="document-item">
+                                <i class="fas fa-file-pdf"></i>
+                                <span class="translatable" data-ar="البيان الصحفي - يناير 2025.pdf" data-en="Press Release - January 2025.pdf">البيان الصحفي - يناير 2025.pdf</span>
+                                <a href="#" class="btn-download"><i class="fas fa-download"></i></a>
+                            </div>
+                            <div class="document-item">
+                                <i class="fas fa-file-pdf"></i>
+                                <span class="translatable" data-ar="المواد الإعلامية - مجموعة الصور.pdf" data-en="Media Kit - Image Collection.pdf">المواد الإعلامية - مجموعة الصور.pdf</span>
+                                <a href="#" class="btn-download"><i class="fas fa-download"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Portal Features -->
+    <section class="py-5 bg-light">
+        <div class="container">
+            <div class="text-center mb-5">
+                <h2 class="section-title translatable" data-ar="🌟 مزايا بوابة المعرفة" data-en="🌟 Knowledge Portal Features">🌟 مزايا بوابة المعرفة</h2>
+            </div>
+
+            <div class="row g-4">
+                <div class="col-lg-3 col-md-6">
+                    <div class="feature-box text-center h-100 p-4">
+                        <div class="feature-icon-wrapper mb-3">
+                            <i class="fas fa-file-download fa-3x"></i>
+                        </div>
+                        <h5 class="translatable"
+                            data-ar="معاينة وتحميل الملفات"
+                            data-en="Preview and Download Files">
+                            معاينة وتحميل الملفات
+                        </h5>
+                        <p class="translatable"
+                           data-ar="بصيغ متعددة لتسهيل الاستخدام"
+                           data-en="In multiple formats PDF, PowerPoint for ease of use">
+                            بصيغ متعددة لتسهيل الاستخدام
+                        </p>
+                    </div>
+                </div>
+
+                <div class="col-lg-3 col-md-6">
+                    <div class="feature-box text-center h-100 p-4">
+                        <div class="feature-icon-wrapper mb-3">
+                            <i class="fas fa-filter fa-3x"></i>
+                        </div>
+                        <h5 class="translatable"
+                            data-ar="تصنيف الملفات"
+                            data-en="File Classification">
+                            تصنيف الملفات
+                        </h5>
+                        <p class="translatable"
+                           data-ar="حسب النوع أو السنة أو القطاع الاستثماري لضمان تنظيم فعال"
+                           data-en="By type, year, or investment sector to ensure effective organization">
+                            حسب النوع أو السنة أو القطاع الاستثماري لضمان تنظيم فعال
+                        </p>
+                    </div>
+                </div>
+
+                <div class="col-lg-3 col-md-6">
+                    <div class="feature-box text-center h-100 p-4">
+                        <div class="feature-icon-wrapper mb-3">
+                            <i class="fas fa-sync-alt fa-3x"></i>
+                        </div>
+                        <h5 class="translatable"
+                            data-ar="تحديث دوري"
+                            data-en="Regular Updates">
+                            تحديث دوري
+                        </h5>
+                        <p class="translatable"
+                           data-ar="لضمان توفر أحدث المعلومات الرسمية والمعتمدة"
+                           data-en="To ensure availability of latest official and approved information">
+                            لضمان توفر أحدث المعلومات الرسمية والمعتمدة
+                        </p>
+                    </div>
+                </div>
+
+                <div class="col-lg-3 col-md-6">
+                    <div class="feature-box text-center h-100 p-4">
+                        <div class="feature-icon-wrapper mb-3">
+                            <i class="fas fa-mouse-pointer fa-3x"></i>
+                        </div>
+                        <h5 class="translatable"
+                            data-ar="واجهة سهلة الاستخدام"
+                            data-en="User-Friendly Interface">
+                            واجهة سهلة الاستخدام
+                        </h5>
+                        <p class="translatable"
+                           data-ar="لتصفح الملفات بكفاءة وسرعة عالية"
+                           data-en="For browsing files efficiently and quickly">
+                            لتصفح الملفات بكفاءة وسرعة عالية
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Closing Statement -->
+    <section class="py-5">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-10 mx-auto">
+                    <div class="portal-closing-statement p-5 text-center">
+                        <i class="fas fa-shield-alt fa-4x mb-4" style="color: var(--secondary-color);"></i>
+                        <h3 class="mb-4 translatable"
+                            data-ar="مصدر موثوق للمعلومات"
+                            data-en="A Trusted Source of Information">
+                            مصدر موثوق للمعلومات
+                        </h3>
+                        <p class="lead translatable"
+                           data-ar="تمثل بوابة المعرفة مصدرًا موثوقًا للمعلومات لأي شريك أو مستثمر، وتؤكد التزام الشركة بالشفافية والاحترافية في كل تواصل رسمي، مع تمكين جميع الأطراف من الوصول السريع للمعلومات الدقيقة والموثوقة."
+                           data-en="The Knowledge Portal represents a trusted source of information for any partner or investor, affirming the company's commitment to transparency and professionalism in all official communications, while enabling all parties to quickly access accurate and reliable information.">
+                            تمثل بوابة المعرفة مصدرًا موثوقًا للمعلومات لأي شريك أو مستثمر، وتؤكد التزام الشركة بالشفافية والاحترافية في كل تواصل رسمي، مع تمكين جميع الأطراف من الوصول السريع للمعلومات الدقيقة والموثوقة.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Call to Action -->
+    <section class="cta-section py-5">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-8 mx-auto text-center">
+                    <h2 class="display-5 mb-4 translatable"
+                        data-ar="هل تحتاج إلى معلومات إضافية؟"
+                        data-en="Need Additional Information?">
+                        هل تحتاج إلى معلومات إضافية؟
+                    </h2>
+                    <p class="lead mb-4 translatable"
+                       data-ar="فريقنا جاهز لمساعدتك في الحصول على أي معلومات أو وثائق إضافية تحتاجها"
+                       data-en="Our team is ready to help you obtain any additional information or documents you need">
+                        فريقنا جاهز لمساعدتك في الحصول على أي معلومات أو وثائق إضافية تحتاجها
+                    </p>
+                    <div class="d-flex gap-3 justify-content-center flex-wrap">
+                        <a href="contact.html" class="btn btn-gold btn-lg translatable" data-ar="تواصل معنا" data-en="Contact Us">تواصل معنا</a>
+                        <a href="about.html" class="btn btn-outline-light btn-lg translatable" data-ar="عن الشركة" data-en="About Company">عن الشركة</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer py-5">
+        <div class="container">
+            <div class="row g-4">
+                <!-- Company Info -->
+                <div class="col-lg-4">
+                    <h4 class="mb-4 translatable" data-ar="الوكالة الدولية" data-en="International Agency">الوكالة الدولية</h4>
+                    <p class="translatable"
+                       data-ar="شركة رائدة في مجال التنمية الاقتصادية والاستثمار وإدارة المشاريع متعددة القطاعات"
+                       data-en="A leading company in economic development, investment, and multi-sector project management">
+                        شركة رائدة في مجال التنمية الاقتصادية والاستثمار وإدارة المشاريع متعددة القطاعات
+                    </p>
+                    <div class="social-links mt-4">
+                        <a href="#" class="me-3"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" class="me-3"><i class="fab fa-twitter"></i></a>
+                        <a href="#" class="me-3"><i class="fab fa-linkedin-in"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                    </div>
+                </div>
+
+                <!-- Quick Links -->
+                <div class="col-lg-2 col-md-6">
+                    <h5 class="mb-4 translatable" data-ar="روابط سريعة" data-en="Quick Links">روابط سريعة</h5>
+                    <ul class="list-unstyled footer-links">
+                        <li><a href="index.html" class="translatable" data-ar="الرئيسية" data-en="Home">الرئيسية</a></li>
+                        <li><a href="about.html" class="translatable" data-ar="من نحن" data-en="About Us">من نحن</a></li>
+                        <li><a href="sectors.html" class="translatable" data-ar="قطاعاتنا" data-en="Our Sectors">قطاعاتنا</a></li>
+                        <li><a href="services.html" class="translatable" data-ar="خدماتنا" data-en="Services">خدماتنا</a></li>
+                    </ul>
+                </div>
+
+                <!-- More Links -->
+                <div class="col-lg-3 col-md-6">
+                    <h5 class="mb-4 translatable" data-ar="المزيد" data-en="More">المزيد</h5>
+                    <ul class="list-unstyled footer-links">
+                        <li><a href="global-presence.html" class="translatable" data-ar="انتشارنا العالمي" data-en="Global Presence">انتشارنا العالمي</a></li>
+                        <li><a href="completed-projects.html" class="translatable" data-ar="أعمالنا المنجزة" data-en="Completed Projects">أعمالنا المنجزة</a></li>
+                        <li><a href="knowledge-portal.html" class="translatable" data-ar="بوابة المعرفة" data-en="Knowledge Portal">بوابة المعرفة</a></li>
+                        <li><a href="contact.html" class="translatable" data-ar="تواصل معنا" data-en="Contact">تواصل معنا</a></li>
+                    </ul>
+                </div>
+
+                <!-- Contact Info -->
+                <div class="col-lg-3 col-md-6">
+                    <h5 class="mb-4 translatable" data-ar="معلومات التواصل" data-en="Contact Info">معلومات التواصل</h5>
+                    <ul class="list-unstyled footer-contact">
+                        <li>
+                            <i class="fas fa-map-marker-alt me-2"></i>
+                            <span class="translatable" data-ar="المعبيلة الجنوبية – السيب – مسقط" data-en="South Al Maabilah - Seeb - Muscat">المعبيلة الجنوبية – السيب – مسقط</span>
+                        </li>
+                        <li>
+                            <i class="fas fa-envelope me-2"></i>
+                            <a href="mailto:info@iedi.com">info@iedi.com</a>
+                        </li>
+                        <li>
+                            <i class="fas fa-phone me-2"></i>
+                            <span>+968 XXXX XXXX</span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+
+            <hr class="my-4">
+
+            <div class="row">
+                <div class="col-md-6 text-center text-md-start">
+                    <p class="mb-0">
+                        <span class="translatable" data-ar="© 2025 الوكالة الدولية. جميع الحقوق محفوظة" data-en="© 2025 International Agency. All rights reserved">© 2025 الوكالة الدولية. جميع الحقوق محفوظة</span>
+                    </p>
+                </div>
+                <div class="col-md-6 text-center text-md-end">
+                    <p class="mb-0">
+                        <span class="translatable" data-ar="رقم السجل التجاري:" data-en="CR No:">رقم السجل التجاري:</span> 1625895
+                    </p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+
+    <!-- Language System -->
+    <script src="language.js"></script>
+
+    <!-- Custom Scripts -->
+    <script src="script.js"></script>
+</body>
+</html>

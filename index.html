@@ -1,0 +1,777 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl" data-lang="ar">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- SEO Meta Tags -->
+    <meta name="description" content="شركة رائدة في مجال التنمية الاقتصادية والاستثمار وإدارة المشاريع متعددة القطاعات - التعدين، الخدمات الإدارية، السياحة، العقارات، الوساطة المالية، إنتاج المعادن الثمينة، مقاولات البناء">
+    <meta name="keywords" content="التنمية الاقتصادية، الاستثمار، إدارة المشاريع، التعدين، السياحة، العقارات، الوساطة المالية، المعادن الثمينة، البناء والتشييد">
+    <meta name="author" content="شركة التنمية والاستثمار">
+    <meta name="robots" content="index, follow">
+
+    <!-- Open Graph Meta Tags -->
+    <meta property="og:title" content="شركة التنمية والاستثمار | Development & Investment Company">
+    <meta property="og:description" content="شركة رائدة في مجال التنمية الاقتصادية والاستثمار وإدارة المشاريع متعددة القطاعات">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://dev-invest.com">
+    <meta property="og:image" content="https://dev-invest.com/assets/og-image.jpg">
+
+    <!-- Twitter Card Meta Tags -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="شركة التنمية والاستثمار">
+    <meta name="twitter:description" content="شركة رائدة في مجال التنمية الاقتصادية والاستثمار">
+
+    <!-- Canonical URL -->
+    <link rel="canonical" href="https://dev-invest.com/">
+
+    <title class="translatable" data-ar="شركة التنمية والاستثمار | الرئيسية" data-en="Development & Investment Company | Home">شركة التنمية والاستثمار | الرئيسية</title>
+
+    <!-- Bootstrap CSS (Dynamic) -->
+    <link id="bootstrap-css" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.rtl.min.css" rel="stylesheet">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;600;700;900&family=Roboto:wght@300;400;500;700;900&display=swap" rel="stylesheet">
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <!-- Navigation -->
+    <nav class="navbar navbar-expand-lg navbar-dark fixed-top" id="mainNav">
+        <div class="container">
+            <a class="navbar-brand" href="index.html">
+                <i class="fas fa-gem me-2"></i>
+                <span class="translatable" data-ar="الوكالة الدولية" data-en="International Agency">الوكالة الدولية</span>
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link active translatable" href="index.html" data-ar="الرئيسية" data-en="Home">الرئيسية</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link translatable" href="about.html" data-ar="من نحن" data-en="About Us">من نحن</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link translatable" href="sectors.html" data-ar="قطاعاتنا" data-en="Our Sectors">قطاعاتنا</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link translatable" href="services.html" data-ar="خدماتنا" data-en="Our Services">خدماتنا</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link translatable" href="global-presence.html" data-ar="انتشارنا العالمي" data-en="Global Presence">انتشارنا العالمي</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link translatable" href="completed-projects.html" data-ar="أعمالنا المنجزة" data-en="Completed Projects">أعمالنا المنجزة</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link translatable" href="knowledge-portal.html" data-ar="بوابة المعرفة" data-en="Knowledge Portal">بوابة المعرفة</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link translatable" href="contact.html" data-ar="تواصل معنا" data-en="Contact Us">تواصل معنا</a>
+                    </li>
+                    <li class="nav-item">
+                        <button class="btn btn-lang" id="langSwitch" onclick="toggleLanguage()">
+                            <i class="fas fa-globe me-1"></i>
+                            <span class="translatable" data-ar="EN" data-en="AR">EN</span>
+                        </button>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero-section">
+        <div class="hero-overlay"></div>
+        <div class="container h-100">
+            <div class="row h-100 align-items-center">
+                <div class="col-lg-10 mx-auto text-center hero-content">
+                    <h1 class="hero-title animate-fade-in translatable"
+                        data-ar="الاستثمار الذكي.. مسارنا نحو تنمية مستدامة"
+                        data-en="Smart Investment.. Our Path to Sustainable Development">
+                        الاستثمار الذكي.. مسارنا نحو تنمية مستدامة
+                    </h1>
+                    <p class="hero-subtitle animate-fade-in-delay translatable"
+                       data-ar="نحن في شركة الوكالة الدولية للتنمية الاقتصادية والاستثمار ش.م.م نعمل على تحويل الفرص إلى مشاريع ذات أثر اقتصادي حقيقي. حضورنا العالمي وشبكة شركائنا تُمكّننا من تنفيذ استثمارات مدروسة تخدم المجتمعات وتولد قيمة مستدامة للمستثمرين والشركاء المحليين."
+                       data-en="At International Agency for Economic Development and Investment LLC, we transform opportunities into projects with real economic impact. Our global presence and partner network enable us to execute well-studied investments that serve communities and generate sustainable value for investors and local partners.">
+                        نحن في شركة الوكالة الدولية للتنمية الاقتصادية والاستثمار ش.م.م نعمل على تحويل الفرص إلى مشاريع ذات أثر اقتصادي حقيقي. حضورنا العالمي وشبكة شركائنا تُمكّننا من تنفيذ استثمارات مدروسة تخدم المجتمعات وتولد قيمة مستدامة للمستثمرين والشركاء المحليين.
+                    </p>
+                    <div class="hero-buttons animate-fade-in-delay-2">
+                        <a href="sectors.html" class="btn btn-primary btn-lg me-3">
+                            <i class="fas fa-chart-line me-2"></i>
+                            <span class="translatable" data-ar="قطاعات العمل" data-en="Our Sectors">قطاعات العمل</span>
+                        </a>
+                        <a href="contact.html" class="btn btn-outline-light btn-lg">
+                            <i class="fas fa-handshake me-2"></i>
+                            <span class="translatable" data-ar="كن شريكاً" data-en="Be a Partner">كن شريكاً</span>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="scroll-indicator">
+            <a href="#brief">
+                <i class="fas fa-chevron-down"></i>
+            </a>
+        </div>
+    </section>
+
+    <!-- Brief Overview Section -->
+    <section id="brief" class="section-padding bg-light">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-10 mx-auto">
+                    <div class="text-center mb-5">
+                        <h2 class="section-title translatable" data-ar="لمحة موجزة" data-en="Brief Overview">لمحة موجزة</h2>
+                    </div>
+                    <div class="brief-content p-5 bg-white rounded shadow-sm">
+                        <p class="lead translatable"
+                           data-ar="تأسست شركتنا لتكون جسرًا بين رؤوس الأموال والفرص التنموية في مناطق استراتيجية من المنطقة والعالم. نمتلك فريقًا متعدد التخصصات يضم خبراء في الدراسات الاستثمارية، إدارة المشاريع، التخطيط العمراني، الهندسة، والتمويل."
+                           data-en="Our company was established to be a bridge between capital and development opportunities in strategic regions. We have a multidisciplinary team including experts in investment studies, project management, urban planning, engineering, and finance.">
+                            تأسست شركتنا لتكون جسرًا بين رؤوس الأموال والفرص التنموية في مناطق استراتيجية من المنطقة والعالم. نمتلك فريقًا متعدد التخصصات يضم خبراء في الدراسات الاستثمارية، إدارة المشاريع، التخطيط العمراني، الهندسة، والتمويل.
+                        </p>
+                        <p class="translatable"
+                           data-ar="نهجنا القيمي يقوم على الشفافية، المهنية، والالتزام بالمعايير البيئية والاجتماعية للاستدامة."
+                           data-en="Our value approach is based on transparency, professionalism, and commitment to environmental and social standards for sustainability.">
+                            نهجنا القيمي يقوم على الشفافية، المهنية، والالتزام بالمعايير البيئية والاجتماعية للاستدامة.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- What We Offer Section -->
+    <section class="section-padding">
+        <div class="container">
+            <div class="text-center mb-5">
+                <h2 class="section-title translatable" data-ar="ما الذي نُقدّمه؟" data-en="What Do We Offer?">ما الذي نُقدّمه؟</h2>
+            </div>
+            <div class="row g-4">
+                <div class="col-lg-6">
+                    <div class="offer-card h-100 p-4">
+                        <div class="offer-icon mb-3">
+                            <i class="fas fa-bullseye"></i>
+                        </div>
+                        <h4 class="translatable"
+                            data-ar="استثمارات موجهة بالأثر"
+                            data-en="Impact-Driven Investments">
+                            استثمارات موجهة بالأثر
+                        </h4>
+                        <p class="translatable"
+                           data-ar="نركز على مشاريع تُحقق فوائد اقتصادية واجتماعية مستدامة (التعدين المسؤول، تطوير السياحة المجتمعية، مشاريع إسكان مستدامة)."
+                           data-en="We focus on projects that achieve sustainable economic and social benefits (responsible mining, community tourism development, sustainable housing projects).">
+                            نركز على مشاريع تُحقق فوائد اقتصادية واجتماعية مستدامة (التعدين المسؤول، تطوير السياحة المجتمعية، مشاريع إسكان مستدامة).
+                        </p>
+                    </div>
+                </div>
+                <div class="col-lg-6">
+                    <div class="offer-card h-100 p-4">
+                        <div class="offer-icon mb-3">
+                            <i class="fas fa-handshake"></i>
+                        </div>
+                        <h4 class="translatable"
+                            data-ar="شراكات استراتيجية محلية ودولية"
+                            data-en="Strategic Local & International Partnerships">
+                            شراكات استراتيجية محلية ودولية
+                        </h4>
+                        <p class="translatable"
+                           data-ar="نُنشئ تحالفات مع مؤسسات حكومية وقطاع خاص لضمان تنفيذ المشاريع على أسس قانونية ومالية سليمة."
+                           data-en="We establish alliances with government institutions and private sector to ensure project implementation on sound legal and financial foundations.">
+                            نُنشئ تحالفات مع مؤسسات حكومية وقطاع خاص لضمان تنفيذ المشاريع على أسس قانونية ومالية سليمة.
+                        </p>
+                    </div>
+                </div>
+                <div class="col-lg-6">
+                    <div class="offer-card h-100 p-4">
+                        <div class="offer-icon mb-3">
+                            <i class="fas fa-project-diagram"></i>
+                        </div>
+                        <h4 class="translatable"
+                            data-ar="حلول متكاملة لإدارة المشروعات"
+                            data-en="Integrated Project Management Solutions">
+                            حلول متكاملة لإدارة المشروعات
+                        </h4>
+                        <p class="translatable"
+                           data-ar="من دراسة الجدوى والتمويل وحتى التنفيذ والتسويق والتشغيل."
+                           data-en="From feasibility studies and financing to implementation, marketing, and operation.">
+                            من دراسة الجدوى والتمويل وحتى التنفيذ والتسويق والتشغيل.
+                        </p>
+                    </div>
+                </div>
+                <div class="col-lg-6">
+                    <div class="offer-card h-100 p-4">
+                        <div class="offer-icon mb-3">
+                            <i class="fas fa-shield-alt"></i>
+                        </div>
+                        <h4 class="translatable"
+                            data-ar="ضمان الحماية والأمن المؤسسي"
+                            data-en="Corporate Protection & Security Assurance">
+                            ضمان الحماية والأمن المؤسسي
+                        </h4>
+                        <p class="translatable"
+                           data-ar="حلول أمن الشركات لتأمين الأصول ودرء المخاطر التشغيلية والمالية."
+                           data-en="Company Security solutions to secure assets and mitigate operational and financial risks.">
+                            حلول أمن الشركات لتأمين الأصول ودرء المخاطر التشغيلية والمالية.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Quick Overview Section -->
+    <section id="overview" class="section-padding bg-light">
+        <div class="container">
+            <div class="row g-4">
+                <div class="col-lg-3 col-md-6">
+                    <div class="overview-card">
+                        <div class="overview-icon">
+                            <i class="fas fa-chart-pie"></i>
+                        </div>
+                        <h4 class="translatable" data-ar="قطاعات العمل" data-en="Work Sectors">قطاعات العمل</h4>
+                        <p class="translatable" data-ar="7 قطاعات استثمارية متنوعة بإمكانيات نمو حقيقية" data-en="7 diverse investment sectors with real growth potential">7 قطاعات استثمارية متنوعة بإمكانيات نمو حقيقية</p>
+                        <a href="sectors.html" class="overview-link translatable" data-ar="اقرأ المزيد" data-en="Read More">اقرأ المزيد <i class="fas fa-arrow-left ms-2"></i></a>
+                    </div>
+                </div>
+                <div class="col-lg-3 col-md-6">
+                    <div class="overview-card">
+                        <div class="overview-icon">
+                            <i class="fas fa-globe-americas"></i>
+                        </div>
+                        <h4 class="translatable" data-ar="انتشارنا العالمي" data-en="Global Presence">انتشارنا العالمي</h4>
+                        <p class="translatable" data-ar="6 مكاتب في مناطق استراتيجية حول العالم" data-en="6 offices in strategic locations worldwide">6 مكاتب في مناطق استراتيجية حول العالم</p>
+                        <a href="global-presence.html" class="overview-link translatable" data-ar="اقرأ المزيد" data-en="Read More">اقرأ المزيد <i class="fas fa-arrow-left ms-2"></i></a>
+                    </div>
+                </div>
+                <div class="col-lg-3 col-md-6">
+                    <div class="overview-card">
+                        <div class="overview-icon">
+                            <i class="fas fa-check-circle"></i>
+                        </div>
+                        <h4 class="translatable" data-ar="أعمالنا المنجزة" data-en="Completed Projects">أعمالنا المنجزة</h4>
+                        <p class="translatable" data-ar="50+ مشروع مُنجز بنجاح عبر مختلف القطاعات" data-en="50+ successfully completed projects across sectors">50+ مشروع مُنجز بنجاح عبر مختلف القطاعات</p>
+                        <a href="completed-projects.html" class="overview-link translatable" data-ar="اقرأ المزيد" data-en="Read More">اقرأ المزيد <i class="fas fa-arrow-left ms-2"></i></a>
+                    </div>
+                </div>
+                <div class="col-lg-3 col-md-6">
+                    <div class="overview-card">
+                        <div class="overview-icon">
+                            <i class="fas fa-leaf"></i>
+                        </div>
+                        <h4 class="translatable" data-ar="الاستدامة" data-en="Sustainability">الاستدامة</h4>
+                        <p class="translatable" data-ar="التزام كامل بالمعايير البيئية والاجتماعية" data-en="Full commitment to environmental and social standards">التزام كامل بالمعايير البيئية والاجتماعية</p>
+                        <a href="about.html" class="overview-link translatable" data-ar="اقرأ المزيد" data-en="Read More">اقرأ المزيد <i class="fas fa-arrow-left ms-2"></i></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Work Sectors Detail Section -->
+    <section class="section-padding sectors-detail-section">
+        <div class="container">
+            <div class="text-center mb-5">
+                <h2 class="section-title translatable" data-ar="قطاعات العمل" data-en="Work Sectors">قطاعات العمل</h2>
+                <div class="section-divider"></div>
+            </div>
+            <p class="sectors-intro translatable"
+               data-ar="نُركّز جهودنا في قطاعات يتميز كل منها بإمكانيات نمو حقيقية وحاجة إلى شراكات رأسمالية استراتيجية: التعدين، السياحة، العقارات، مقاولات البناء، الخدمات الإدارية والتخطيطية، الوساطة المالية، وإنتاج المعادن الثمينة."
+               data-en="We focus our efforts on sectors each characterized by real growth potential and the need for strategic capital partnerships: mining, tourism, real estate, construction, administrative and planning services, financial intermediation, and precious metals production.">
+                نُركّز جهودنا في قطاعات يتميز كل منها بإمكانيات نمو حقيقية وحاجة إلى شراكات رأسمالية استراتيجية: التعدين، السياحة، العقارات، مقاولات البناء، الخدمات الإدارية والتخطيطية، الوساطة المالية، وإنتاج المعادن الثمينة.
+            </p>
+            <div class="text-center mt-4">
+                <a href="sectors.html" class="btn btn-primary btn-lg">
+                    <i class="fas fa-chart-line me-2"></i>
+                    <span class="translatable" data-ar="استعرض القطاعات بالتفصيل" data-en="Explore Sectors in Detail">استعرض القطاعات بالتفصيل</span>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Geographic Edge Section -->
+    <section class="section-padding bg-light">
+        <div class="container">
+            <div class="text-center mb-5">
+                <h2 class="section-title translatable" data-ar="ميزة التمركز الجغرافي" data-en="Geographic Positioning Advantage">ميزة التمركز الجغرافي</h2>
+                <div class="section-divider"></div>
+                <p class="section-subtitle translatable"
+                   data-ar="بفضل فروعنا في مسقط (عُمان)، دبي، مقديشو، نيروبي، الخرطوم، والرياض، نحن قادرون على فهم الديناميكيات المحلية والربط الفاعل بين الفرص الإقليمية والعالمية."
+                   data-en="Thanks to our offices in Muscat (Oman), Dubai, Mogadishu, Nairobi, Khartoum, and Riyadh, we are able to understand local dynamics and effectively connect regional and global opportunities.">
+                    بفضل فروعنا في مسقط (عُمان)، دبي، مقديشو، نيروبي، الخرطوم، والرياض، نحن قادرون على فهم الديناميكيات المحلية والربط الفاعل بين الفرص الإقليمية والعالمية.
+                </p>
+            </div>
+            <div class="row g-4">
+                <div class="col-lg-4 col-md-6">
+                    <div class="geographic-edge-card">
+                        <div class="edge-icon">
+                            <i class="fas fa-globe-africa"></i>
+                        </div>
+                        <h4 class="translatable" data-ar="تغطية إقليمية واسعة" data-en="Extensive Regional Coverage">تغطية إقليمية واسعة</h4>
+                        <p class="translatable"
+                           data-ar="وجودنا في 6 مواقع استراتيجية يمكننا من خدمة المستثمرين في أفريقيا والشرق الأوسط"
+                           data-en="Our presence in 6 strategic locations enables us to serve investors in Africa and the Middle East">
+                            وجودنا في 6 مواقع استراتيجية يمكننا من خدمة المستثمرين في أفريقيا والشرق الأوسط
+                        </p>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6">
+                    <div class="geographic-edge-card">
+                        <div class="edge-icon">
+                            <i class="fas fa-network-wired"></i>
+                        </div>
+                        <h4 class="translatable" data-ar="شبكة شراكات محلية" data-en="Local Partnership Network">شبكة شراكات محلية</h4>
+                        <p class="translatable"
+                           data-ar="علاقات قوية مع الحكومات والقطاع الخاص في كل منطقة نعمل بها"
+                           data-en="Strong relationships with governments and private sector in every region we operate">
+                            علاقات قوية مع الحكومات والقطاع الخاص في كل منطقة نعمل بها
+                        </p>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6">
+                    <div class="geographic-edge-card">
+                        <div class="edge-icon">
+                            <i class="fas fa-clock"></i>
+                        </div>
+                        <h4 class="translatable" data-ar="استجابة سريعة" data-en="Rapid Response">استجابة سريعة</h4>
+                        <p class="translatable"
+                           data-ar="فريق محلي في كل مكتب يضمن سرعة التنفيذ ومتابعة المشاريع بكفاءة"
+                           data-en="Local team in each office ensures rapid execution and efficient project monitoring">
+                            فريق محلي في كل مكتب يضمن سرعة التنفيذ ومتابعة المشاريع بكفاءة
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sustainability Commitment Section -->
+    <section class="section-padding">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-lg-6 mb-4 mb-lg-0">
+                    <img src="https://images.unsplash.com/photo-1497435334941-8c899ee9e8e9?w=800&h=600&fit=crop&q=85"
+                         alt="Sustainability" class="img-fluid rounded shadow-lg">
+                </div>
+                <div class="col-lg-6">
+                    <div class="sustainability-content">
+                        <h2 class="section-title translatable"
+                            data-ar="التزامنا بالاستدامة والمسؤولية"
+                            data-en="Our Commitment to Sustainability & Responsibility">
+                            التزامنا بالاستدامة والمسؤولية
+                        </h2>
+                        <div class="section-divider"></div>
+                        <p class="translatable"
+                           data-ar="الاستثمار بالنسبة لنا ليس فقط ربحًا بل مسؤولية. نلتزم بالمعايير الدولية للاستثمار المستدام ونضع في صلب استراتيجيتنا الحفاظ على البيئة، واحترام حقوق المجتمعات، وتعزيز الحوكمة الرشيدة."
+                           data-en="For us, investment is not just about profit but responsibility. We commit to international standards for sustainable investment and place at the core of our strategy environmental preservation, respect for community rights, and promoting good governance.">
+                            الاستثمار بالنسبة لنا ليس فقط ربحًا بل مسؤولية. نلتزم بالمعايير الدولية للاستثمار المستدام ونضع في صلب استراتيجيتنا الحفاظ على البيئة، واحترام حقوق المجتمعات، وتعزيز الحوكمة الرشيدة.
+                        </p>
+                        <ul class="sustainability-list">
+                            <li class="translatable" data-ar="معايير بيئية صارمة" data-en="Strict environmental standards">معايير بيئية صارمة</li>
+                            <li class="translatable" data-ar="مشاركة مجتمعية فعالة" data-en="Effective community engagement">مشاركة مجتمعية فعالة</li>
+                            <li class="translatable" data-ar="شفافية في التقارير المالية" data-en="Transparency in financial reporting">شفافية في التقارير المالية</li>
+                            <li class="translatable" data-ar="حوكمة مؤسسية قوية" data-en="Strong corporate governance">حوكمة مؤسسية قوية</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Success Highlights Section -->
+    <section class="section-padding highlights-section">
+        <div class="container">
+            <div class="text-center mb-5">
+                <h2 class="section-title text-white translatable" data-ar="قصص نجاح سريعة" data-en="Success Highlights">قصص نجاح سريعة</h2>
+                <div class="section-divider"></div>
+                <p class="text-white opacity-75 translatable"
+                   data-ar="نماذج من إنجازاتنا في قطاعات متنوعة"
+                   data-en="Examples of our achievements across diverse sectors">
+                    نماذج من إنجازاتنا في قطاعات متنوعة
+                </p>
+            </div>
+            <div class="row g-4">
+                <div class="col-lg-6">
+                    <div class="highlight-box">
+                        <i class="fas fa-mountain"></i>
+                        <h4 class="translatable"
+                            data-ar="مشاريع تقييم وتطوير مواقع تعدين"
+                            data-en="Mining Site Evaluation & Development Projects">
+                            مشاريع تقييم وتطوير مواقع تعدين
+                        </h4>
+                        <p class="translatable"
+                           data-ar="في الصومال وكينيا، حيث تم توثيق الاحتياطيات وإنشاء خطط تشغيلية متكاملة بالتعاون مع شركاء دوليين."
+                           data-en="In Somalia and Kenya, where reserves were documented and comprehensive operational plans were established in collaboration with international partners.">
+                            في الصومال وكينيا، حيث تم توثيق الاحتياطيات وإنشاء خطط تشغيلية متكاملة بالتعاون مع شركاء دوليين.
+                        </p>
+                    </div>
+                </div>
+                <div class="col-lg-6">
+                    <div class="highlight-box">
+                        <i class="fas fa-umbrella-beach"></i>
+                        <h4 class="translatable"
+                            data-ar="شراكة في مشروع منتجع سياحي"
+                            data-en="Partnership in Tourist Resort Project">
+                            شراكة في مشروع منتجع سياحي
+                        </h4>
+                        <p class="translatable"
+                           data-ar="في مقديشو (تم تأجيله لحين استقرار الأوضاع)، كان من المخطط توفير 150 وظيفة مباشرة وزيادة الدخل السياحي المحلي."
+                           data-en="In Mogadishu (postponed pending stabilization), it was planned to provide 150 direct jobs and increase local tourism income.">
+                            في مقديشو (تم تأجيله لحين استقرار الأوضاع)، كان من المخطط توفير 150 وظيفة مباشرة وزيادة الدخل السياحي المحلي.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Call to Action Section -->
+    <section class="cta-section">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-10 mx-auto text-center cta-content">
+                    <h2 class="translatable"
+                        data-ar="هل تبحث عن شريك استثماري موثوق؟"
+                        data-en="Looking for a Trusted Investment Partner?">
+                        هل تبحث عن شريك استثماري موثوق؟
+                    </h2>
+                    <p class="translatable"
+                       data-ar="سواء كنت مستثمرًا يبحث عن فرصة مدروسة، أو جهة حكومية تسعى لشراكة تنموية، أو شركة تحتاج إلى دعم استشاري.. نحن هنا لنتحاور ونضع الحلول الأنسب."
+                       data-en="Whether you are an investor looking for a well-studied opportunity, a government entity seeking a development partnership, or a company needing advisory support... we are here to discuss and provide the most suitable solutions.">
+                        سواء كنت مستثمرًا يبحث عن فرصة مدروسة، أو جهة حكومية تسعى لشراكة تنموية، أو شركة تحتاج إلى دعم استشاري.. نحن هنا لنتحاور ونضع الحلول الأنسب.
+                    </p>
+                    <a href="mailto:info@iaedi.com" class="cta-email">
+                        <i class="fas fa-envelope"></i>
+                        <span>info@iaedi.com</span>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Preview Section -->
+    <section id="about-preview" class="section-padding bg-light">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-lg-6 mb-4">
+                    <div class="about-image-wrapper">
+                        <img src="https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?w=800" alt="Company Building" class="img-fluid rounded shadow-lg">
+                        <div class="about-badge">
+                            <i class="fas fa-award"></i>
+                            <span class="translatable" data-ar="+15 سنة خبرة" data-en="+15 Years Experience">+15 سنة خبرة</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-6">
+                    <div class="about-content">
+                        <h2 class="section-title translatable" data-ar="من نحن" data-en="About Us">من نحن</h2>
+                        <div class="section-divider"></div>
+                        <h3 class="mb-4 translatable" data-ar="نحن شركاؤكم في النجاح والتطور" data-en="We Are Your Partners in Success and Development">نحن شركاؤكم في النجاح والتطور</h3>
+                        <p class="lead translatable"
+                           data-ar="نحن شركة متخصصة في مجال التنمية الاقتصادية والاستثمار، نعمل على إدارة وتطوير المشاريع متعددة القطاعات بكفاءة عالية واحترافية متميزة."
+                           data-en="We are a company specialized in economic development and investment, managing and developing multi-sector projects with high efficiency and distinguished professionalism.">
+                            نحن شركة متخصصة في مجال التنمية الاقتصادية والاستثمار، نعمل على إدارة وتطوير المشاريع متعددة القطاعات بكفاءة عالية واحترافية متميزة.
+                        </p>
+                        <p class="translatable"
+                           data-ar="نؤمن بأن التنمية المستدامة هي المفتاح لمستقبل أفضل، ونسعى جاهدين لتحقيق ذلك من خلال استراتيجيات استثمارية مبتكرة وإدارة فعالة للموارد."
+                           data-en="We believe that sustainable development is the key to a better future, and we strive to achieve this through innovative investment strategies and effective resource management.">
+                            نؤمن بأن التنمية المستدامة هي المفتاح لمستقبل أفضل، ونسعى جاهدين لتحقيق ذلك من خلال استراتيجيات استثمارية مبتكرة وإدارة فعالة للموارد.
+                        </p>
+                        <a href="about.html" class="btn btn-primary mt-3">
+                            <span class="translatable" data-ar="المزيد عن الشركة" data-en="More About Us">المزيد عن الشركة</span>
+                            <i class="fas fa-arrow-left ms-2"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Investment Sectors Preview -->
+    <section id="sectors-preview" class="section-padding">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-12 text-center mb-5">
+                    <h2 class="section-title translatable" data-ar="القطاعات الاستثمارية" data-en="Investment Sectors">القطاعات الاستثمارية</h2>
+                    <div class="section-divider"></div>
+                    <p class="section-subtitle translatable" data-ar="تغطية شاملة لمختلف القطاعات الاقتصادية" data-en="Comprehensive coverage of various economic sectors">تغطية شاملة لمختلف القطاعات الاقتصادية</p>
+                </div>
+            </div>
+            <div class="row g-4">
+                <div class="col-lg-4 col-md-6">
+                    <div class="sector-card">
+                        <i class="fas fa-mountain"></i>
+                        <h5 class="translatable" data-ar="التعدين واستغلال المحاجر" data-en="Mining & Quarrying">التعدين واستغلال المحاجر</h5>
+                        <p class="translatable" data-ar="استثمار وتنمية الموارد الطبيعية" data-en="Investment and development of natural resources">استثمار وتنمية الموارد الطبيعية</p>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6">
+                    <div class="sector-card">
+                        <i class="fas fa-chart-line"></i>
+                        <h5 class="translatable" data-ar="الخدمات الإدارية" data-en="Administrative Services">الخدمات الإدارية</h5>
+                        <p class="translatable" data-ar="تقديم حلول تنظيمية واستشارية مبتكرة" data-en="Innovative organizational and consultancy solutions">تقديم حلول تنظيمية واستشارية مبتكرة</p>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6">
+                    <div class="sector-card">
+                        <i class="fas fa-plane"></i>
+                        <h5 class="translatable" data-ar="السياحة" data-en="Tourism">السياحة</h5>
+                        <p class="translatable" data-ar="تطوير وجهات ومشاريع سياحية ذات عائد تنموي" data-en="Development of tourism destinations with developmental returns">تطوير وجهات ومشاريع سياحية ذات عائد تنموي</p>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6">
+                    <div class="sector-card">
+                        <i class="fas fa-building"></i>
+                        <h5 class="translatable" data-ar="العقارات" data-en="Real Estate">العقارات</h5>
+                        <p class="translatable" data-ar="إدارة وتطوير المشاريع السكنية والتجارية" data-en="Management and development of residential and commercial projects">إدارة وتطوير المشاريع السكنية والتجارية</p>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6">
+                    <div class="sector-card">
+                        <i class="fas fa-hand-holding-usd"></i>
+                        <h5 class="translatable" data-ar="الوساطة المالية" data-en="Financial Intermediation">الوساطة المالية</h5>
+                        <p class="translatable" data-ar="الربط بين رؤوس الأموال والفرص الاستثمارية" data-en="Connecting capital with investment opportunities">الربط بين رؤوس الأموال والفرص الاستثمارية</p>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6">
+                    <div class="sector-card">
+                        <i class="fas fa-gem"></i>
+                        <h5 class="translatable" data-ar="إنتاج المعادن الثمينة" data-en="Precious Metals Production">إنتاج المعادن الثمينة</h5>
+                        <p class="translatable" data-ar="مشاريع صناعية في مجالات الذهب والمعادن" data-en="Industrial projects in gold and metals">مشاريع صناعية في مجالات الذهب والمعادن</p>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6">
+                    <div class="sector-card">
+                        <i class="fas fa-hard-hat"></i>
+                        <h5 class="translatable" data-ar="مقاولات البناء والتشييد" data-en="Construction & Building">مقاولات البناء والتشييد</h5>
+                        <p class="translatable" data-ar="تنفيذ المشاريع بمعايير جودة واستدامة عالية" data-en="Project execution with high quality and sustainability standards">تنفيذ المشاريع بمعايير جودة واستدامة عالية</p>
+                    </div>
+                </div>
+            </div>
+            <div class="text-center mt-5">
+                <a href="sectors.html" class="btn btn-primary btn-lg">
+                    <span class="translatable" data-ar="عرض جميع القطاعات" data-en="View All Sectors">عرض جميع القطاعات</span>
+                    <i class="fas fa-arrow-left ms-2"></i>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Statistics Section -->
+    <section id="stats" class="stats-section">
+        <div class="stats-overlay"></div>
+        <div class="container">
+            <div class="row text-center">
+                <div class="col-lg-3 col-md-6 mb-4">
+                    <div class="stat-item">
+                        <i class="fas fa-project-diagram"></i>
+                        <h3 class="counter" data-target="250">0</h3>
+                        <p class="translatable" data-ar="مشروع منجز" data-en="Completed Projects">مشروع منجز</p>
+                    </div>
+                </div>
+                <div class="col-lg-3 col-md-6 mb-4">
+                    <div class="stat-item">
+                        <i class="fas fa-users"></i>
+                        <h3 class="counter" data-target="180">0</h3>
+                        <p class="translatable" data-ar="عميل راضٍ" data-en="Satisfied Clients">عميل راضٍ</p>
+                    </div>
+                </div>
+                <div class="col-lg-3 col-md-6 mb-4">
+                    <div class="stat-item">
+                        <i class="fas fa-award"></i>
+                        <h3 class="counter" data-target="45">0</h3>
+                        <p class="translatable" data-ar="جائزة وتكريم" data-en="Awards & Honors">جائزة وتكريم</p>
+                    </div>
+                </div>
+                <div class="col-lg-3 col-md-6 mb-4">
+                    <div class="stat-item">
+                        <i class="fas fa-clock"></i>
+                        <h3><span class="counter" data-target="15">0</span>+</h3>
+                        <p class="translatable" data-ar="سنة خبرة" data-en="Years of Experience">سنة خبرة</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Knowledge Portal Preview Section -->
+    <section id="knowledge-preview" class="section-padding bg-light">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-12 text-center mb-5">
+                    <h2 class="section-title translatable" data-ar="بوابة المعرفة" data-en="Knowledge Portal">بوابة المعرفة</h2>
+                    <div class="section-divider"></div>
+                    <p class="section-subtitle translatable" data-ar="مصادر معرفية وتقارير وأبحاث في مجال التنمية والاستثمار" data-en="Knowledge resources, reports and research in development and investment">مصادر معرفية وتقارير وأبحاث في مجال التنمية والاستثمار</p>
+                </div>
+            </div>
+            <div class="row g-4">
+                <div class="col-lg-4 col-md-6">
+                    <div class="news-card">
+                        <div class="news-image">
+                            <img src="https://images.unsplash.com/photo-1456513080510-7bf3a84b82f8?w=600" alt="Report 1">
+                            <div class="news-badge">
+                                <i class="fas fa-file-alt"></i>
+                                <span class="translatable" data-ar="تقرير" data-en="Report">تقرير</span>
+                            </div>
+                        </div>
+                        <div class="news-content">
+                            <div class="news-meta">
+                                <span><i class="fas fa-download me-2"></i><span class="translatable" data-ar="PDF - 2.5 MB" data-en="PDF - 2.5 MB">PDF - 2.5 MB</span></span>
+                            </div>
+                            <h4 class="translatable" data-ar="التقرير السنوي للتنمية الاقتصادية 2024" data-en="Annual Economic Development Report 2024">التقرير السنوي للتنمية الاقتصادية 2024</h4>
+                            <p class="translatable" data-ar="تحليل شامل لأداء القطاعات الاقتصادية وتوقعات النمو المستقبلية" data-en="Comprehensive analysis of economic sectors performance and future growth projections">تحليل شامل لأداء القطاعات الاقتصادية وتوقعات النمو المستقبلية</p>
+                            <a href="knowledge-portal.html" class="news-link translatable" data-ar="تحميل التقرير" data-en="Download Report">تحميل التقرير <i class="fas fa-arrow-left ms-2"></i></a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6">
+                    <div class="news-card">
+                        <div class="news-image">
+                            <img src="https://images.unsplash.com/photo-1434030216411-0b793f4b4173?w=600" alt="Study 1">
+                            <div class="news-badge event-badge">
+                                <i class="fas fa-book"></i>
+                                <span class="translatable" data-ar="دراسة" data-en="Study">دراسة</span>
+                            </div>
+                        </div>
+                        <div class="news-content">
+                            <div class="news-meta">
+                                <span><i class="fas fa-download me-2"></i><span class="translatable" data-ar="PDF - 3.8 MB" data-en="PDF - 3.8 MB">PDF - 3.8 MB</span></span>
+                            </div>
+                            <h4 class="translatable" data-ar="دراسة الجدوى الاستثمارية في القطاعات الناشئة" data-en="Investment Feasibility Study in Emerging Sectors">دراسة الجدوى الاستثمارية في القطاعات الناشئة</h4>
+                            <p class="translatable" data-ar="تقييم الفرص الاستثمارية في القطاعات الواعدة مع تحليل المخاطر والعوائد" data-en="Assessment of investment opportunities in promising sectors with risk and return analysis">تقييم الفرص الاستثمارية في القطاعات الواعدة مع تحليل المخاطر والعوائد</p>
+                            <a href="knowledge-portal.html" class="news-link translatable" data-ar="تحميل الدراسة" data-en="Download Study">تحميل الدراسة <i class="fas fa-arrow-left ms-2"></i></a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6">
+                    <div class="news-card">
+                        <div class="news-image">
+                            <img src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?w=600" alt="Research 1">
+                            <div class="news-badge">
+                                <i class="fas fa-microscope"></i>
+                                <span class="translatable" data-ar="بحث" data-en="Research">بحث</span>
+                            </div>
+                        </div>
+                        <div class="news-content">
+                            <div class="news-meta">
+                                <span><i class="fas fa-download me-2"></i><span class="translatable" data-ar="PDF - 4.2 MB" data-en="PDF - 4.2 MB">PDF - 4.2 MB</span></span>
+                            </div>
+                            <h4 class="translatable" data-ar="الاستثمار المستدام: نحو مستقبل اقتصادي أخضر" data-en="Sustainable Investment: Towards a Green Economic Future">الاستثمار المستدام: نحو مستقبل اقتصادي أخضر</h4>
+                            <p class="translatable" data-ar="بحث علمي حول أهمية الاستثمار المستدام وتأثيره على التنمية الاقتصادية" data-en="Scientific research on the importance of sustainable investment and its impact on economic development">بحث علمي حول أهمية الاستثمار المستدام وتأثيره على التنمية الاقتصادية</p>
+                            <a href="knowledge-portal.html" class="news-link translatable" data-ar="تحميل البحث" data-en="Download Research">تحميل البحث <i class="fas fa-arrow-left ms-2"></i></a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="text-center mt-5">
+                <a href="knowledge-portal.html" class="btn btn-primary btn-lg">
+                    <span class="translatable" data-ar="زيارة بوابة المعرفة" data-en="Visit Knowledge Portal">زيارة بوابة المعرفة</span>
+                    <i class="fas fa-arrow-left ms-2"></i>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer py-5">
+        <div class="container">
+            <div class="row g-4">
+                <!-- Company Info -->
+                <div class="col-lg-4">
+                    <h4 class="mb-4 translatable" data-ar="الوكالة الدولية" data-en="International Agency">الوكالة الدولية</h4>
+                    <p class="translatable"
+                       data-ar="شركة رائدة في مجال التنمية الاقتصادية والاستثمار وإدارة المشاريع متعددة القطاعات"
+                       data-en="A leading company in economic development, investment, and multi-sector project management">
+                        شركة رائدة في مجال التنمية الاقتصادية والاستثمار وإدارة المشاريع متعددة القطاعات
+                    </p>
+                    <div class="social-links mt-4">
+                        <a href="#" class="me-3"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" class="me-3"><i class="fab fa-twitter"></i></a>
+                        <a href="#" class="me-3"><i class="fab fa-linkedin-in"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                    </div>
+                </div>
+
+                <!-- Quick Links -->
+                <div class="col-lg-2 col-md-6">
+                    <h5 class="mb-4 translatable" data-ar="روابط سريعة" data-en="Quick Links">روابط سريعة</h5>
+                    <ul class="list-unstyled footer-links">
+                        <li><a href="index.html" class="translatable" data-ar="الرئيسية" data-en="Home">الرئيسية</a></li>
+                        <li><a href="about.html" class="translatable" data-ar="من نحن" data-en="About Us">من نحن</a></li>
+                        <li><a href="sectors.html" class="translatable" data-ar="قطاعاتنا" data-en="Our Sectors">قطاعاتنا</a></li>
+                        <li><a href="services.html" class="translatable" data-ar="خدماتنا" data-en="Services">خدماتنا</a></li>
+                    </ul>
+                </div>
+
+                <!-- More Links -->
+                <div class="col-lg-3 col-md-6">
+                    <h5 class="mb-4 translatable" data-ar="المزيد" data-en="More">المزيد</h5>
+                    <ul class="list-unstyled footer-links">
+                        <li><a href="global-presence.html" class="translatable" data-ar="انتشارنا العالمي" data-en="Global Presence">انتشارنا العالمي</a></li>
+                        <li><a href="completed-projects.html" class="translatable" data-ar="أعمالنا المنجزة" data-en="Completed Projects">أعمالنا المنجزة</a></li>
+                        <li><a href="knowledge-portal.html" class="translatable" data-ar="بوابة المعرفة" data-en="Knowledge Portal">بوابة المعرفة</a></li>
+                        <li><a href="contact.html" class="translatable" data-ar="تواصل معنا" data-en="Contact">تواصل معنا</a></li>
+                    </ul>
+                </div>
+
+                <!-- Contact Info -->
+                <div class="col-lg-3 col-md-6">
+                    <h5 class="mb-4 translatable" data-ar="معلومات التواصل" data-en="Contact Info">معلومات التواصل</h5>
+                    <ul class="list-unstyled footer-contact">
+                        <li>
+                            <i class="fas fa-map-marker-alt me-2"></i>
+                            <span class="translatable" data-ar="المعبيلة الجنوبية – السيب – مسقط" data-en="South Al Maabilah - Seeb - Muscat">المعبيلة الجنوبية – السيب – مسقط</span>
+                        </li>
+                        <li>
+                            <i class="fas fa-envelope me-2"></i>
+                            <a href="mailto:info@iedi.com">info@iedi.com</a>
+                        </li>
+                        <li>
+                            <i class="fas fa-phone me-2"></i>
+                            <span>+968 XXXX XXXX</span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+
+            <hr class="my-4">
+
+            <div class="row">
+                <div class="col-md-6 text-center text-md-start">
+                    <p class="mb-0">
+                        <span class="translatable" data-ar="© 2025 الوكالة الدولية. جميع الحقوق محفوظة" data-en="© 2025 International Agency. All rights reserved">© 2025 الوكالة الدولية. جميع الحقوق محفوظة</span>
+                    </p>
+                </div>
+                <div class="col-md-6 text-center text-md-end">
+                    <p class="mb-0">
+                        <span class="translatable" data-ar="رقم السجل التجاري:" data-en="CR No:">رقم السجل التجاري:</span> 1625895
+                    </p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scroll to Top Button -->
+    <button id="scrollTop" class="scroll-top">
+        <i class="fas fa-arrow-up"></i>
+    </button>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+
+    <!-- Custom JavaScript -->
+    <script src="script.js"></script>
+    <script src="language.js"></script>
+
+</body>
+</html>
